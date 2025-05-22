@@ -46,8 +46,8 @@ Here is an illustration of a student's original response and the extracted reaso
 
 We provide two main code modules:
 
-- `llm_reasoning.py` – For extracting structured causal reasoning graphs.
-- `auto_grading/main.py` – For running automated scoring using the extracted structure and multimodal inputs.
+- `llm_edu_grading/LLM` – For extracting structured causal reasoning graphs.
+- `llm_edu_grading/auto_grading` – For running automated scoring using the extracted structure and multimodal inputs.
 
 ---
 
