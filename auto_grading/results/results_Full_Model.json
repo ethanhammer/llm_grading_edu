@@ -1,0 +1,12 @@
+[
+    {
+        "path": "/localscratch2/haohaozhu/projects/AI_EDU/reprocess/Output_Image_18_19/M18G18N3A1/M18G18N3A1_28_model2_64.jpg",
+        "original_score": 3,
+        "predicted_class": 3
+    },
+    {
+        "path": "/localscratch2/haohaozhu/projects/AI_EDU/reprocess/Output_Image_18_19/M18G18N3A1/M18G18N3A1_10_model2_56.jpg",
+        "original_score": 3,
+        "predicted_class": 3
+    }
+]
