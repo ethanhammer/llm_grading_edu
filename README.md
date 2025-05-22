@@ -8,7 +8,7 @@ This repository provides the code, data samples for our IJCAI 2025 paper accepte
 
 ---
 
-## 🧠 Abstract
+## Abstract
 
 Automated assessment of open responses in K–12 science education poses significant challenges due to the multimodal nature of student work, which often integrates textual explanations, drawings, and handwritten elements. Traditional evaluation methods that focus solely on textual analysis fail to capture the full breadth of student reasoning and are susceptible to biases such as handwriting neatness or answer length.
 
