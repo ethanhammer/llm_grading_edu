@@ -116,7 +116,7 @@
     "Writing Average": 1.0
 },
 {
-    "path": "/localscratch2/haohaozhu/projects/AI_EDU/reprocess/Output_Image_18_19/M18K3A3B1/M18K3A3B1_17_model2_29.jpg",
+    "path": "./Data_Sample/img/M18K3A3B1_17_model2_29.jpg",
     "score": 3,
     "graph": {
         "nodes": [
@@ -202,7 +202,7 @@
     "Writing Average": 2.5
 },
 {
-    "path": "/localscratch2/haohaozhu/projects/AI_EDU/reprocess/Output_Image_18_19/M18G18N3A1/M18G18N3A1_10_model2_56.jpg",
+    "path": "./Data_Sample/img/M18G18N3A1_10_model2_56.jpg",
     "score": 3,
     "graph": {
         "nodes": [
@@ -260,7 +260,7 @@
     "Writing Average": 1.0
 },
 {
-    "path": "/localscratch2/haohaozhu/projects/AI_EDU/reprocess/Output_Image_18_19/M18G18N3A1/M18G18N3A1_28_model2_64.jpg",
+    "path": "./Data_Sample/img/M18G18N3A1_28_model2_64.jpg",
     "score": 3,
     "graph": {
         "nodes": [
@@ -309,7 +309,7 @@
     "Writing Average": 2.0
 },
 {
-    "path": "/localscratch2/haohaozhu/projects/AI_EDU/reprocess/Output_Image_18_19/M18K3A3C1/M18K3A3C1_27_model2_110.jpg",
+    "path": "./Data_Sample/img/M18K3A3C1_27_model2_110.jpg",
     "score": 3,
     "graph": {
         "nodes": [
