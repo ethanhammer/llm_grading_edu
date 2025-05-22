@@ -1,1 +1,40 @@
-[]
+[
+    {
+        "Drawing Elements": [
+            "squirrel",
+            "sun",
+            "cloud",
+            "boat",
+            "water",
+            "sky"
+        ],
+        "Written Text": "They have to get foot they will that to eat seafood a way to breath undr wotr",
+        "Score": 2,
+        "Relationships": {
+            "Within Drawing": "The squirrel is on a boat surrounded by water, with the sun and clouds in the sky.",
+            "Text-Drawing Connection": "The text mentions survival adaptations such as eating seafood and breathing underwater, which is supported by the drawing of a squirrel on water."
+        },
+        "Reasoning": "The drawing includes several elements such as a squirrel, boat, and water, depicting a flooded environment. The text discusses adaptations like eating seafood and breathing underwater for survival, complementing the drawing. While there is a connection between the elements, the explanation of adaptive changes is not fully detailed or comprehensive. This aligns with a Level 2 score due to minor gaps in detail.",
+        "Drawing Grade": "B",
+        "Writing Grade": "B",
+        "image_path": "/localscratch2/haohaozhu/projects/AI_EDU/llm_edu_grading/auto_grading/Data_Sample/img/M18D1D3B1_03_model2_23_3.jpg"
+    },
+    {
+        "Drawing Elements": [
+            "squirrel",
+            "water",
+            "X's",
+            "flippers"
+        ],
+        "Written Text": "the squirrel wood need to learn to swimf grow swim flippers",
+        "Score": 2,
+        "Relationships": {
+            "Within Drawing": "The squirrel is shown with flippers in water, indicating adaptation for swimming.",
+            "Text-Drawing Connection": "The text explains that squirrels need to learn to swim and grow flippers, which is depicted in the drawing with the flippers on the squirrel."
+        },
+        "Reasoning": "The model features the primary elements needed to demonstrate how squirrels might adapt to a flooded environment (i.e., developing flippers for swimming). The drawing is clear, showing a squirrel with flippers in water, in line with the text. While there's a good connection between the drawn and written elements, more detailed understanding or additional adaptations could yield a higher score. However, it does address the prompt sufficiently for a level 2 score.",
+        "Drawing Grade": "B",
+        "Writing Grade": "B",
+        "image_path": "/localscratch2/haohaozhu/projects/AI_EDU/llm_edu_grading/auto_grading/Data_Sample/img/M18K3A3F1_10_model2_67_3.jpg"
+    }
+]
