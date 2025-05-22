@@ -8,16 +8,9 @@ This repository provides the code, data samples for our IJCAI 2025 paper accepte
 
 ---
 
-## Abstrct
+## 🧠 Abstract
 
-Automated assessment of open responses in K–12
-science education poses significant challenges due
-to the multimodal nature of student work, which
-often integrates textual explanations, drawings, and
-handwritten elements. Traditional evaluation methods that focus solely on textual analysis fail to
-capture the full breadth of student reasoning and
-are susceptible to biases such as handwriting neat-
-ness or answer length.
+Automated assessment of open responses in K–12 science education poses significant challenges due to the multimodal nature of student work, which often integrates textual explanations, drawings, and handwritten elements. Traditional evaluation methods that focus solely on textual analysis fail to capture the full breadth of student reasoning and are susceptible to biases such as handwriting neatness or answer length.
 
 ### 🧩 Our Solution
 
@@ -33,8 +26,32 @@ We propose a **LLM-augmented grading framework** that:
 
 ---
 
-## 🚀 Getting Started
+### 📊 Data Samples and Processed Metadata
 
+You can find original student response samples and corresponding LLM-processed metadata in:
+
+```
+llm_edu_grading/auto_grading/Data_Sample
+```
+
+Here is an illustration of a student's original response and the extracted reasoning graph from the LLM:
+
+<p align="center">
+  <img src="./fig/casestudy_1.png" width="720">
+</p>
+
+---
+
+### ⚙️ Functional Code Modules
+
+We provide two main code modules:
+
+- `llm_reasoning.py` – For extracting structured causal reasoning graphs.
+- `auto_grading/main.py` – For running automated scoring using the extracted structure and multimodal inputs.
+
+---
+
+## 🚀 Getting Started
 
 ### 🛠️ Installation
 
@@ -51,10 +68,14 @@ conda activate llm_grading
 conda env update -f llm_edu_grading/llm_grading_env.yaml
 ```
 
+---
 
 ### 💻 Running the Code
+
 #### 1. LLM Reasoning (Causal Graph Extraction)
+
 To run the LLM-based causal reasoning extraction:
+
 ```bash
 cd llm_edu_grading
 
@@ -66,12 +87,19 @@ export DASHSCOPE_API_KEY="your-dashscope-key"
 python llm_reasoning.py openai     # for OpenAI
 python llm_reasoning.py qwen       # for Qwen
 ```
-#### 2.Automated Grading
+
+#### 2. Automated Grading
+
 ```bash
 # Navigate to the grading module
 cd llm_edu_grading/auto_grading
 
 # Run grading
 python main.py
-
 ```
+
+---
+
+## 📜 License
+
+This project is licensed under the [MIT License](./LICENSE).
