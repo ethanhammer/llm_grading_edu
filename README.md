@@ -77,7 +77,7 @@ conda env update -f llm_grading_edu/llm_grading_env.yaml
 To run the LLM-based causal reasoning extraction:
 
 ```bash
-cd llm_edu_grading
+cd llm_grading_edu
 
 # Set your API keys
 export OPENAI_API_KEY="your-openai-key"
