@@ -31,7 +31,7 @@ We propose a **LLM-augmented grading framework** that:
 You can find original student response samples and corresponding LLM-processed metadata in:
 
 ```
-llm_edu_grading/auto_grading/Data_Sample
+llm_grading_edu/auto_grading/Data_Sample
 ```
 
 Here is an illustration of a student's original response and the extracted reasoning graph from the LLM:
@@ -46,8 +46,8 @@ Here is an illustration of a student's original response and the extracted reaso
 
 We provide two main code modules:
 
-- `llm_edu_grading/LLM` – For extracting structured causal reasoning graphs.
-- `llm_edu_grading/auto_grading` – For running automated scoring using the extracted structure and multimodal inputs.
+- `llm_grading_edu/LLM` – For extracting structured causal reasoning graphs.
+- `llm_grading_edu/auto_grading` – For running automated scoring using the extracted structure and multimodal inputs.
 
 ---
 
@@ -65,7 +65,7 @@ conda create -n llm_grading python=3.10
 conda activate llm_grading
 
 # Install required packages
-conda env update -f llm_edu_grading/llm_grading_env.yaml
+conda env update -f llm_grading_edu/llm_grading_env.yaml
 ```
 
 ---
@@ -92,7 +92,7 @@ python llm_reasoning.py qwen       # for Qwen
 
 ```bash
 # Navigate to the grading module
-cd llm_edu_grading/auto_grading
+cd llm_grading_edu/auto_grading
 
 # Run grading
 python main.py
