@@ -28,11 +28,13 @@ We propose a **LLM-augmented grading framework** that:
 
 ### 📊 Data Samples and Processed Metadata
 
+To protect student privacy, the full original dataset is **not publicly released**. We share  **de‑identified sample files** that let you run and test the code end‑to‑end.
 You can find original student response samples and corresponding LLM-processed metadata in:
 
 ```
 llm_grading_edu/auto_grading/Data_Sample
 ```
+
 
 Here is an illustration of a student's original response and the extracted reasoning graph from the LLM:
 
