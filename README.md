@@ -76,9 +76,12 @@ conda env update -f llm_grading_edu/llm_grading_env.yaml
 
 #### 1. LLM Reasoning (Causal Graph Extraction)
 
+
+
 To run the LLM-based causal reasoning extraction:
 
 ```bash
+#Please run the code under the llm_grading_edu folder
 cd llm_grading_edu
 
 # Set your API keys
@@ -94,6 +97,7 @@ python llm_reasoning.py qwen       # for Qwen
 
 ```bash
 # Navigate to the grading module
+#Please run the code under the llm_grading_edu/auto_grading folder
 cd llm_grading_edu/auto_grading
 
 # Run grading
