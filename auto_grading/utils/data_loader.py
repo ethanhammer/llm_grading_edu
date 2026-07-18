@@ -16,7 +16,11 @@ def _load_reference_graphs(graph_path):
     try:
         with open(graph_path, 'r', encoding='utf-8') as f:
             records = json.load(f)
-    except (FileNotFoundError, json.JSONDecodeError):
+    except FileNotFoundError:
+        print(f"[WARN] Reference graph file not found: {graph_path}. Continuing with empty reference graphs.")
+        return {}
+    except json.JSONDecodeError:
+        print(f"[WARN] Reference graph file is not valid JSON: {graph_path}. Continuing with empty reference graphs.")
         return {}
 
     reference_graphs = {}
@@ -43,6 +47,7 @@ def load_data(json_file_path, ground_truth_path=None):
 
     reference_graphs = _load_reference_graphs(ground_truth_path)
     normalized = []
+    matched_reference_graphs = 0
 
     for item in data:
         if not isinstance(item, dict):
@@ -109,6 +114,9 @@ def load_data(json_file_path, ground_truth_path=None):
             return new_g
 
         item['reference_graph'] = _graph_map_to_categories(ref_graph)
+        ref_edges = ((item['reference_graph'] or {}).get('edges') or []) if isinstance(item['reference_graph'], dict) else []
+        if ref_edges:
+            matched_reference_graphs += 1
 
         score = item.get('Adjusted Human Score')
 
@@ -130,5 +138,12 @@ def load_data(json_file_path, ground_truth_path=None):
             pass
 
         normalized.append(item)
+
+    if ground_truth_path:
+        total = len(normalized)
+        print(
+            f"[INFO] Reference graph coverage: {matched_reference_graphs}/{total} "
+            "records have a non-empty matched reference graph."
+        )
 
     return normalized

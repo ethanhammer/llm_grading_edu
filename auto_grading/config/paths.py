@@ -7,7 +7,7 @@ os.makedirs(RESULTS_DIR, exist_ok=True)
 
 JSON_FILE_PATH = os.path.join(BASE_DIR, "Data_Sample", "meta_info_from_llm_train.json")
 TEST_JSON_FILE_PATH = os.path.join(BASE_DIR, "Data_Sample", "meta_info_from_llm_ud.json")
-GROUND_TRUTH_GRAPH_PATH = os.path.join(BASE_DIR, "Data_Sample", "reasoning_gt_graphs_train.json")
+GROUND_TRUTH_GRAPH_PATH = os.path.join(BASE_DIR, "Data_Sample", "reasoning_gt_graphs.json")
 GROUND_TRUTH_TEST_GRAPH_PATH = os.path.join(BASE_DIR, "Data_Sample", "reasoning_gt_graphs_ud.json")
 RESULTS_PATH = os.path.join(RESULTS_DIR, "grading_results.json")
 

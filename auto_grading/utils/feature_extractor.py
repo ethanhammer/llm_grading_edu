@@ -94,11 +94,11 @@ class StudentScoreCalculator:
         student_nodes, student_edges, student_undirected_edges = self._collect_graph_tokens(student_graph)
         ref_nodes, ref_edges, ref_undirected_edges = self._collect_graph_tokens(ref_graph)
 
-        # if self.print_graphs:
-        #     qid = item.get('question_id', '<no-id>')
-        #     print(f"[GRAPH-COMPARE] question_id={qid}")
-        #     print("  student edges:", sorted(list(student_edges)))
-        #     print("  reference edges:", sorted(list(ref_edges)))
+        if self.print_graphs:
+             qid = item.get('question_id', '<no-id>')
+             print(f"[GRAPH-COMPARE] question_id={qid}")
+             print("  student edges:", sorted(list(student_edges)))
+             print("  reference edges:", sorted(list(ref_edges)))
 
         if not student_nodes and not ref_nodes and not student_edges and not ref_edges:
             return 1.0
