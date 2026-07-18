@@ -1,0 +1,852 @@
+[
+    {
+        "question_id": "EV.11.101.1",
+        "graph": {
+            "nodes": [
+                "Range of tolerance",
+                "Optimum condition is a subset of range of tolerance"
+            ],
+            "edges": [
+                [
+                    "Range of tolerance",
+                    "Optimum condition is a subset of range of tolerance"
+                ]
+            ],
+            "adjacency_list": {
+                "Range of tolerance": [
+                    "Optimum condition is a subset of range of tolerance"
+                ],
+                "Optimum condition is a subset of range of tolerance": []
+            },
+            "node_categories": {
+                "Range of tolerance": "Question Context or Given Information",
+                "Optimum condition is a subset of range of tolerance": "Question Context or Given Information"
+            },
+            "category_to_nodes": {
+                "Question Context or Given Information": [
+                    "Range of tolerance",
+                    "Optimum condition is a subset of range of tolerance"
+                ]
+            },
+            "node_id_to_label": {
+                "var_A": "Range of tolerance",
+                "var_B": "Optimum condition is a subset of range of tolerance"
+            },
+            "raw_edges_by_id": [
+                {
+                    "source": "var_A",
+                    "target": "var_B"
+                }
+            ]
+        }
+    },
+    {
+        "question_id": "EV.12b.103.1",
+        "graph": {
+            "nodes": [
+                "Pot 1 received 5 milliliters of water daily",
+                "Pot 2 received 10 milliliters of water daily and produced 4 cm root growth",
+                "Pot 3 received 15 milliliters of water daily and produced 8 cm root growth",
+                "Pot 4 received 20 milliliters of water daily and produced 5 cm root growth",
+                "Pot 5 received 25 milliliters of water daily",
+                "Radish seeds in Pots 2-4 showed root growth while seeds in Pots 1 and 5 showed no growth",
+                "Growth indicates viable water amounts for radish seeds",
+                "Absence of growth indicates toxic water amounts for radish seeds",
+                "Range of tolerance is defined by water amounts producing viable growth",
+                "Range of tolerance for these radish seeds is 10-20 milliliters of water per day"
+            ],
+            "edges": [
+                [
+                    "Pot 1 received 5 milliliters of water daily",
+                    "Absence of growth indicates toxic water amounts for radish seeds"
+                ],
+                [
+                    "Pot 2 received 10 milliliters of water daily and produced 4 cm root growth",
+                    "Growth indicates viable water amounts for radish seeds"
+                ],
+                [
+                    "Pot 3 received 15 milliliters of water daily and produced 8 cm root growth",
+                    "Growth indicates viable water amounts for radish seeds"
+                ],
+                [
+                    "Pot 4 received 20 milliliters of water daily and produced 5 cm root growth",
+                    "Growth indicates viable water amounts for radish seeds"
+                ],
+                [
+                    "Pot 5 received 25 milliliters of water daily",
+                    "Absence of growth indicates toxic water amounts for radish seeds"
+                ],
+                [
+                    "Radish seeds in Pots 2-4 showed root growth while seeds in Pots 1 and 5 showed no growth",
+                    "Range of tolerance is defined by water amounts producing viable growth"
+                ],
+                [
+                    "Range of tolerance is defined by water amounts producing viable growth",
+                    "Range of tolerance for these radish seeds is 10-20 milliliters of water per day"
+                ],
+                [
+                    "Growth indicates viable water amounts for radish seeds",
+                    "Range of tolerance is defined by water amounts producing viable growth"
+                ],
+                [
+                    "Absence of growth indicates toxic water amounts for radish seeds",
+                    "Range of tolerance is defined by water amounts producing viable growth"
+                ]
+            ],
+            "adjacency_list": {
+                "Pot 1 received 5 milliliters of water daily": [
+                    "Absence of growth indicates toxic water amounts for radish seeds"
+                ],
+                "Pot 2 received 10 milliliters of water daily and produced 4 cm root growth": [
+                    "Growth indicates viable water amounts for radish seeds"
+                ],
+                "Pot 3 received 15 milliliters of water daily and produced 8 cm root growth": [
+                    "Growth indicates viable water amounts for radish seeds"
+                ],
+                "Pot 4 received 20 milliliters of water daily and produced 5 cm root growth": [
+                    "Growth indicates viable water amounts for radish seeds"
+                ],
+                "Pot 5 received 25 milliliters of water daily": [
+                    "Absence of growth indicates toxic water amounts for radish seeds"
+                ],
+                "Radish seeds in Pots 2-4 showed root growth while seeds in Pots 1 and 5 showed no growth": [
+                    "Range of tolerance is defined by water amounts producing viable growth"
+                ],
+                "Growth indicates viable water amounts for radish seeds": [
+                    "Range of tolerance is defined by water amounts producing viable growth"
+                ],
+                "Absence of growth indicates toxic water amounts for radish seeds": [
+                    "Range of tolerance is defined by water amounts producing viable growth"
+                ],
+                "Range of tolerance is defined by water amounts producing viable growth": [
+                    "Range of tolerance for these radish seeds is 10-20 milliliters of water per day"
+                ],
+                "Range of tolerance for these radish seeds is 10-20 milliliters of water per day": []
+            },
+            "node_categories": {
+                "Pot 1 received 5 milliliters of water daily": "Question Context or Given Information",
+                "Pot 2 received 10 milliliters of water daily and produced 4 cm root growth": "Question Context or Given Information",
+                "Pot 3 received 15 milliliters of water daily and produced 8 cm root growth": "Question Context or Given Information",
+                "Pot 4 received 20 milliliters of water daily and produced 5 cm root growth": "Question Context or Given Information",
+                "Pot 5 received 25 milliliters of water daily": "Question Context or Given Information",
+                "Radish seeds in Pots 2-4 showed root growth while seeds in Pots 1 and 5 showed no growth": "Question Context or Given Information",
+                "Growth indicates viable water amounts for radish seeds": "Question Context or Given Information",
+                "Absence of growth indicates toxic water amounts for radish seeds": "Question Context or Given Information",
+                "Range of tolerance is defined by water amounts producing viable growth": "Question Context or Given Information",
+                "Range of tolerance for these radish seeds is 10-20 milliliters of water per day": "Question Context or Given Information"
+            },
+            "category_to_nodes": {
+                "Question Context or Given Information": [
+                    "Pot 1 received 5 milliliters of water daily",
+                    "Pot 2 received 10 milliliters of water daily and produced 4 cm root growth",
+                    "Pot 3 received 15 milliliters of water daily and produced 8 cm root growth",
+                    "Pot 4 received 20 milliliters of water daily and produced 5 cm root growth",
+                    "Pot 5 received 25 milliliters of water daily",
+                    "Radish seeds in Pots 2-4 showed root growth while seeds in Pots 1 and 5 showed no growth",
+                    "Growth indicates viable water amounts for radish seeds",
+                    "Absence of growth indicates toxic water amounts for radish seeds",
+                    "Range of tolerance is defined by water amounts producing viable growth",
+                    "Range of tolerance for these radish seeds is 10-20 milliliters of water per day"
+                ]
+            },
+            "node_id_to_label": {
+                "var_A": "Pot 1 received 5 milliliters of water daily",
+                "var_B": "Pot 2 received 10 milliliters of water daily and produced 4 cm root growth",
+                "var_C": "Pot 3 received 15 milliliters of water daily and produced 8 cm root growth",
+                "var_D": "Pot 4 received 20 milliliters of water daily and produced 5 cm root growth",
+                "var_E": "Pot 5 received 25 milliliters of water daily",
+                "var_F": "Radish seeds in Pots 2-4 showed root growth while seeds in Pots 1 and 5 showed no growth",
+                "var_G": "Growth indicates viable water amounts for radish seeds",
+                "var_H": "Absence of growth indicates toxic water amounts for radish seeds",
+                "var_I": "Range of tolerance is defined by water amounts producing viable growth",
+                "var_J": "Range of tolerance for these radish seeds is 10-20 milliliters of water per day"
+            },
+            "raw_edges_by_id": [
+                {
+                    "source": "var_A",
+                    "target": "var_H"
+                },
+                {
+                    "source": "var_B",
+                    "target": "var_G"
+                },
+                {
+                    "source": "var_C",
+                    "target": "var_G"
+                },
+                {
+                    "source": "var_D",
+                    "target": "var_G"
+                },
+                {
+                    "source": "var_E",
+                    "target": "var_H"
+                },
+                {
+                    "source": "var_F",
+                    "target": "var_I"
+                },
+                {
+                    "source": "var_I",
+                    "target": "var_J"
+                },
+                {
+                    "source": "var_G",
+                    "target": "var_I"
+                },
+                {
+                    "source": "var_H",
+                    "target": "var_I"
+                }
+            ]
+        }
+    },
+    {
+        "question_id": "EV.21.106.1",
+        "graph": {
+            "nodes": [
+                "Different size spoon used to measure salt",
+                "Change in salt amount due to varying spoon size",
+                "Salt concentration within brine shrimp's hatching tolerance range",
+                "Some brine shrimp eggs hatched despite different solution"
+            ],
+            "edges": [
+                [
+                    "Different size spoon used to measure salt",
+                    "Change in salt amount due to varying spoon size"
+                ],
+                [
+                    "Change in salt amount due to varying spoon size",
+                    "Salt concentration within brine shrimp's hatching tolerance range"
+                ],
+                [
+                    "Salt concentration within brine shrimp's hatching tolerance range",
+                    "Some brine shrimp eggs hatched despite different solution"
+                ]
+            ],
+            "adjacency_list": {
+                "Different size spoon used to measure salt": [
+                    "Change in salt amount due to varying spoon size"
+                ],
+                "Change in salt amount due to varying spoon size": [
+                    "Salt concentration within brine shrimp's hatching tolerance range"
+                ],
+                "Salt concentration within brine shrimp's hatching tolerance range": [
+                    "Some brine shrimp eggs hatched despite different solution"
+                ],
+                "Some brine shrimp eggs hatched despite different solution": []
+            },
+            "node_categories": {
+                "Different size spoon used to measure salt": "Question Context or Given Information",
+                "Change in salt amount due to varying spoon size": "Question Context or Given Information",
+                "Salt concentration within brine shrimp's hatching tolerance range": "Question Context or Given Information",
+                "Some brine shrimp eggs hatched despite different solution": "Question Context or Given Information"
+            },
+            "category_to_nodes": {
+                "Question Context or Given Information": [
+                    "Different size spoon used to measure salt",
+                    "Change in salt amount due to varying spoon size",
+                    "Salt concentration within brine shrimp's hatching tolerance range",
+                    "Some brine shrimp eggs hatched despite different solution"
+                ]
+            },
+            "node_id_to_label": {
+                "var_A": "Different size spoon used to measure salt",
+                "var_B": "Change in salt amount due to varying spoon size",
+                "var_C": "Salt concentration within brine shrimp's hatching tolerance range",
+                "var_D": "Some brine shrimp eggs hatched despite different solution"
+            },
+            "raw_edges_by_id": [
+                {
+                    "source": "var_A",
+                    "target": "var_B"
+                },
+                {
+                    "source": "var_B",
+                    "target": "var_C"
+                },
+                {
+                    "source": "var_C",
+                    "target": "var_D"
+                }
+            ]
+        }
+    },
+    {
+        "question_id": "EV.22a.111.1",
+        "graph": {
+            "nodes": [
+                "Question asks if John controlled variables in his experiment.",
+                "John changed two variables: water amount and plant food amount.",
+                "Controlled experiment requires changing only one variable at a time.",
+                "Multiple variables changed prevents determining cause-effect relationships.",
+                "John cannot identify the specific variable affecting results.",
+                "Poor variable control leads to invalid experimental conclusions.",
+                "Conclusion: John did not do a good job controlling variables."
+            ],
+            "edges": [
+                [
+                    "John changed two variables: water amount and plant food amount.",
+                    "Multiple variables changed prevents determining cause-effect relationships."
+                ],
+                [
+                    "Multiple variables changed prevents determining cause-effect relationships.",
+                    "John cannot identify the specific variable affecting results."
+                ],
+                [
+                    "John cannot identify the specific variable affecting results.",
+                    "Poor variable control leads to invalid experimental conclusions."
+                ],
+                [
+                    "Poor variable control leads to invalid experimental conclusions.",
+                    "Conclusion: John did not do a good job controlling variables."
+                ]
+            ],
+            "adjacency_list": {
+                "Question asks if John controlled variables in his experiment.": [],
+                "John changed two variables: water amount and plant food amount.": [
+                    "Multiple variables changed prevents determining cause-effect relationships."
+                ],
+                "Controlled experiment requires changing only one variable at a time.": [],
+                "Multiple variables changed prevents determining cause-effect relationships.": [
+                    "John cannot identify the specific variable affecting results."
+                ],
+                "John cannot identify the specific variable affecting results.": [
+                    "Poor variable control leads to invalid experimental conclusions."
+                ],
+                "Poor variable control leads to invalid experimental conclusions.": [
+                    "Conclusion: John did not do a good job controlling variables."
+                ],
+                "Conclusion: John did not do a good job controlling variables.": []
+            },
+            "node_categories": {
+                "Question asks if John controlled variables in his experiment.": "Question Context or Given Information",
+                "John changed two variables: water amount and plant food amount.": "Question Context or Given Information",
+                "Controlled experiment requires changing only one variable at a time.": "Question Context or Given Information",
+                "Multiple variables changed prevents determining cause-effect relationships.": "Question Context or Given Information",
+                "John cannot identify the specific variable affecting results.": "Question Context or Given Information",
+                "Poor variable control leads to invalid experimental conclusions.": "Question Context or Given Information",
+                "Conclusion: John did not do a good job controlling variables.": "Question Context or Given Information"
+            },
+            "category_to_nodes": {
+                "Question Context or Given Information": [
+                    "Question asks if John controlled variables in his experiment.",
+                    "John changed two variables: water amount and plant food amount.",
+                    "Controlled experiment requires changing only one variable at a time.",
+                    "Multiple variables changed prevents determining cause-effect relationships.",
+                    "John cannot identify the specific variable affecting results.",
+                    "Poor variable control leads to invalid experimental conclusions.",
+                    "Conclusion: John did not do a good job controlling variables."
+                ]
+            },
+            "node_id_to_label": {
+                "var_A": "Question asks if John controlled variables in his experiment.",
+                "var_B": "John changed two variables: water amount and plant food amount.",
+                "var_C": "Controlled experiment requires changing only one variable at a time.",
+                "var_D": "Multiple variables changed prevents determining cause-effect relationships.",
+                "var_E": "John cannot identify the specific variable affecting results.",
+                "var_F": "Poor variable control leads to invalid experimental conclusions.",
+                "var_G": "Conclusion: John did not do a good job controlling variables."
+            },
+            "raw_edges_by_id": [
+                {
+                    "source": "var_B",
+                    "target": "var_D"
+                },
+                {
+                    "source": "var_D",
+                    "target": "var_E"
+                },
+                {
+                    "source": "var_E",
+                    "target": "var_F"
+                },
+                {
+                    "source": "var_F",
+                    "target": "var_G"
+                }
+            ]
+        }
+    },
+    {
+        "question_id": "EV.25.113.1",
+        "graph": {
+            "nodes": [
+                "Mangrove tree is adapted to grow in a saltwater environment (question condition)",
+                "Mangrove tree requires sodium chloride (salt) to maintain cellular homeostasis (scientific mechanism)",
+                "Freshwater environment is outside of the tree's tolerance range for salt (scientific mechanism)",
+                "Osmotic stress occurs due to salt imbalance in freshwater environment (scientific mechanism)",
+                "Mangrove tree dies or fails to grow properly (expected conclusion)"
+            ],
+            "edges": [
+                [
+                    "Mangrove tree is adapted to grow in a saltwater environment (question condition)",
+                    "Mangrove tree requires sodium chloride (salt) to maintain cellular homeostasis (scientific mechanism)"
+                ],
+                [
+                    "Mangrove tree is adapted to grow in a saltwater environment (question condition)",
+                    "Freshwater environment is outside of the tree's tolerance range for salt (scientific mechanism)"
+                ],
+                [
+                    "Mangrove tree requires sodium chloride (salt) to maintain cellular homeostasis (scientific mechanism)",
+                    "Osmotic stress occurs due to salt imbalance in freshwater environment (scientific mechanism)"
+                ],
+                [
+                    "Freshwater environment is outside of the tree's tolerance range for salt (scientific mechanism)",
+                    "Osmotic stress occurs due to salt imbalance in freshwater environment (scientific mechanism)"
+                ],
+                [
+                    "Osmotic stress occurs due to salt imbalance in freshwater environment (scientific mechanism)",
+                    "Mangrove tree dies or fails to grow properly (expected conclusion)"
+                ]
+            ],
+            "adjacency_list": {
+                "Mangrove tree is adapted to grow in a saltwater environment (question condition)": [
+                    "Mangrove tree requires sodium chloride (salt) to maintain cellular homeostasis (scientific mechanism)",
+                    "Freshwater environment is outside of the tree's tolerance range for salt (scientific mechanism)"
+                ],
+                "Mangrove tree requires sodium chloride (salt) to maintain cellular homeostasis (scientific mechanism)": [
+                    "Osmotic stress occurs due to salt imbalance in freshwater environment (scientific mechanism)"
+                ],
+                "Freshwater environment is outside of the tree's tolerance range for salt (scientific mechanism)": [
+                    "Osmotic stress occurs due to salt imbalance in freshwater environment (scientific mechanism)"
+                ],
+                "Osmotic stress occurs due to salt imbalance in freshwater environment (scientific mechanism)": [
+                    "Mangrove tree dies or fails to grow properly (expected conclusion)"
+                ],
+                "Mangrove tree dies or fails to grow properly (expected conclusion)": []
+            },
+            "node_categories": {
+                "Mangrove tree is adapted to grow in a saltwater environment (question condition)": "Question Context or Given Information",
+                "Mangrove tree requires sodium chloride (salt) to maintain cellular homeostasis (scientific mechanism)": "Question Context or Given Information",
+                "Freshwater environment is outside of the tree's tolerance range for salt (scientific mechanism)": "Question Context or Given Information",
+                "Osmotic stress occurs due to salt imbalance in freshwater environment (scientific mechanism)": "Question Context or Given Information",
+                "Mangrove tree dies or fails to grow properly (expected conclusion)": "Question Context or Given Information"
+            },
+            "category_to_nodes": {
+                "Question Context or Given Information": [
+                    "Mangrove tree is adapted to grow in a saltwater environment (question condition)",
+                    "Mangrove tree requires sodium chloride (salt) to maintain cellular homeostasis (scientific mechanism)",
+                    "Freshwater environment is outside of the tree's tolerance range for salt (scientific mechanism)",
+                    "Osmotic stress occurs due to salt imbalance in freshwater environment (scientific mechanism)",
+                    "Mangrove tree dies or fails to grow properly (expected conclusion)"
+                ]
+            },
+            "node_id_to_label": {
+                "var_A": "Mangrove tree is adapted to grow in a saltwater environment (question condition)",
+                "var_B": "Mangrove tree requires sodium chloride (salt) to maintain cellular homeostasis (scientific mechanism)",
+                "var_C": "Freshwater environment is outside of the tree's tolerance range for salt (scientific mechanism)",
+                "var_D": "Osmotic stress occurs due to salt imbalance in freshwater environment (scientific mechanism)",
+                "var_E": "Mangrove tree dies or fails to grow properly (expected conclusion)"
+            },
+            "raw_edges_by_id": [
+                {
+                    "source": "var_A",
+                    "target": "var_B"
+                },
+                {
+                    "source": "var_A",
+                    "target": "var_C"
+                },
+                {
+                    "source": "var_B",
+                    "target": "var_D"
+                },
+                {
+                    "source": "var_C",
+                    "target": "var_D"
+                },
+                {
+                    "source": "var_D",
+                    "target": "var_E"
+                }
+            ]
+        }
+    },
+    {
+        "question_id": "EV.35a.257.1",
+        "graph": {
+            "nodes": [
+                "Changed amount of chicken feed",
+                "Changed amount of calcium",
+                "Two experimental variables changed simultaneously without independent control",
+                "Unable to determine which variable (feed or calcium) affected egg production",
+                "Conclusion: Andrew did not control variables properly, making the experiment invalid",
+                "Proper experimental control requires changing only one variable at a time",
+                "Scientific claim cannot be made because results are not isolatable"
+            ],
+            "edges": [
+                [
+                    "Changed amount of chicken feed",
+                    "Two experimental variables changed simultaneously without independent control"
+                ],
+                [
+                    "Changed amount of calcium",
+                    "Two experimental variables changed simultaneously without independent control"
+                ],
+                [
+                    "Two experimental variables changed simultaneously without independent control",
+                    "Unable to determine which variable (feed or calcium) affected egg production"
+                ],
+                [
+                    "Unable to determine which variable (feed or calcium) affected egg production",
+                    "Conclusion: Andrew did not control variables properly, making the experiment invalid"
+                ],
+                [
+                    "Two experimental variables changed simultaneously without independent control",
+                    "Scientific claim cannot be made because results are not isolatable"
+                ]
+            ],
+            "adjacency_list": {
+                "Changed amount of chicken feed": [
+                    "Two experimental variables changed simultaneously without independent control"
+                ],
+                "Changed amount of calcium": [
+                    "Two experimental variables changed simultaneously without independent control"
+                ],
+                "Two experimental variables changed simultaneously without independent control": [
+                    "Unable to determine which variable (feed or calcium) affected egg production",
+                    "Scientific claim cannot be made because results are not isolatable"
+                ],
+                "Unable to determine which variable (feed or calcium) affected egg production": [
+                    "Conclusion: Andrew did not control variables properly, making the experiment invalid"
+                ],
+                "Conclusion: Andrew did not control variables properly, making the experiment invalid": [],
+                "Proper experimental control requires changing only one variable at a time": [],
+                "Scientific claim cannot be made because results are not isolatable": []
+            },
+            "node_categories": {
+                "Changed amount of chicken feed": "Question Context or Given Information",
+                "Changed amount of calcium": "Question Context or Given Information",
+                "Two experimental variables changed simultaneously without independent control": "Student's Explanation or Mechanism",
+                "Unable to determine which variable (feed or calcium) affected egg production": "Student's Explanation or Mechanism",
+                "Conclusion: Andrew did not control variables properly, making the experiment invalid": "Student's Explanation or Mechanism",
+                "Proper experimental control requires changing only one variable at a time": "Student's Explanation or Mechanism",
+                "Scientific claim cannot be made because results are not isolatable": "Student's Explanation or Mechanism"
+            },
+            "category_to_nodes": {
+                "Question Context or Given Information": [
+                    "Changed amount of chicken feed",
+                    "Changed amount of calcium"
+                ],
+                "Student's Explanation or Mechanism": [
+                    "Two experimental variables changed simultaneously without independent control",
+                    "Unable to determine which variable (feed or calcium) affected egg production",
+                    "Conclusion: Andrew did not control variables properly, making the experiment invalid",
+                    "Proper experimental control requires changing only one variable at a time",
+                    "Scientific claim cannot be made because results are not isolatable"
+                ]
+            },
+            "node_id_to_label": {
+                "var_A": "Changed amount of chicken feed",
+                "var_B": "Changed amount of calcium",
+                "var_C": "Two experimental variables changed simultaneously without independent control",
+                "var_D": "Unable to determine which variable (feed or calcium) affected egg production",
+                "var_E": "Conclusion: Andrew did not control variables properly, making the experiment invalid",
+                "var_F": "Proper experimental control requires changing only one variable at a time",
+                "var_G": "Scientific claim cannot be made because results are not isolatable"
+            },
+            "raw_edges_by_id": [
+                {
+                    "source": "var_A",
+                    "target": "var_C"
+                },
+                {
+                    "source": "var_B",
+                    "target": "var_C"
+                },
+                {
+                    "source": "var_C",
+                    "target": "var_D"
+                },
+                {
+                    "source": "var_D",
+                    "target": "var_E"
+                },
+                {
+                    "source": "var_C",
+                    "target": "var_G"
+                }
+            ]
+        }
+    },
+    {
+        "question_id": "EV.8c.117.1",
+        "graph": {
+            "nodes": [
+                "Unhatched brine shrimp eggs in environments outside the salt tolerance range (0mL and 9mL salt)",
+                "Changing the salt concentration in the environment to a range within tolerance",
+                "Hatching of the eggs indicates they are viable"
+            ],
+            "edges": [
+                [
+                    "Changing the salt concentration in the environment to a range within tolerance",
+                    "Hatching of the eggs indicates they are viable"
+                ],
+                [
+                    "Unhatched brine shrimp eggs in environments outside the salt tolerance range (0mL and 9mL salt)",
+                    "Changing the salt concentration in the environment to a range within tolerance"
+                ]
+            ],
+            "adjacency_list": {
+                "Unhatched brine shrimp eggs in environments outside the salt tolerance range (0mL and 9mL salt)": [
+                    "Changing the salt concentration in the environment to a range within tolerance"
+                ],
+                "Changing the salt concentration in the environment to a range within tolerance": [
+                    "Hatching of the eggs indicates they are viable"
+                ],
+                "Hatching of the eggs indicates they are viable": []
+            },
+            "node_categories": {
+                "Unhatched brine shrimp eggs in environments outside the salt tolerance range (0mL and 9mL salt)": "Question Context or Given Information",
+                "Changing the salt concentration in the environment to a range within tolerance": "Student's Explanation or Mechanism",
+                "Hatching of the eggs indicates they are viable": "Student's Conclusion"
+            },
+            "category_to_nodes": {
+                "Question Context or Given Information": [
+                    "Unhatched brine shrimp eggs in environments outside the salt tolerance range (0mL and 9mL salt)"
+                ],
+                "Student's Explanation or Mechanism": [
+                    "Changing the salt concentration in the environment to a range within tolerance"
+                ],
+                "Student's Conclusion": [
+                    "Hatching of the eggs indicates they are viable"
+                ]
+            },
+            "node_id_to_label": {
+                "var_A": "Unhatched brine shrimp eggs in environments outside the salt tolerance range (0mL and 9mL salt)",
+                "var_B": "Changing the salt concentration in the environment to a range within tolerance",
+                "var_C": "Hatching of the eggs indicates they are viable"
+            },
+            "raw_edges_by_id": [
+                {
+                    "source": "var_B",
+                    "target": "var_C"
+                },
+                {
+                    "source": "var_A",
+                    "target": "var_B"
+                }
+            ]
+        }
+    },
+    {
+        "question_id": "HB.22a.207.1",
+        "graph": {
+            "nodes": [
+                "Visual/hearing stimulus detecting the falling cup (seeing/hearing the cup fall)",
+                "Aisha recognizes the stimulus and moves her hands to avoid the cup",
+                "Identification of the stimulus as visual/hearing detection of the falling cup"
+            ],
+            "edges": [
+                [
+                    "Visual/hearing stimulus detecting the falling cup (seeing/hearing the cup fall)",
+                    "Aisha recognizes the stimulus and moves her hands to avoid the cup"
+                ],
+                [
+                    "Aisha recognizes the stimulus and moves her hands to avoid the cup",
+                    "Identification of the stimulus as visual/hearing detection of the falling cup"
+                ]
+            ],
+            "adjacency_list": {
+                "Visual/hearing stimulus detecting the falling cup (seeing/hearing the cup fall)": [
+                    "Aisha recognizes the stimulus and moves her hands to avoid the cup"
+                ],
+                "Aisha recognizes the stimulus and moves her hands to avoid the cup": [
+                    "Identification of the stimulus as visual/hearing detection of the falling cup"
+                ],
+                "Identification of the stimulus as visual/hearing detection of the falling cup": []
+            },
+            "node_categories": {
+                "Visual/hearing stimulus detecting the falling cup (seeing/hearing the cup fall)": "Question Context or Given Information",
+                "Aisha recognizes the stimulus and moves her hands to avoid the cup": "Student's Conclusion",
+                "Identification of the stimulus as visual/hearing detection of the falling cup": "Question Context or Given Information"
+            },
+            "category_to_nodes": {
+                "Question Context or Given Information": [
+                    "Visual/hearing stimulus detecting the falling cup (seeing/hearing the cup fall)",
+                    "Identification of the stimulus as visual/hearing detection of the falling cup"
+                ],
+                "Student's Conclusion": [
+                    "Aisha recognizes the stimulus and moves her hands to avoid the cup"
+                ]
+            },
+            "node_id_to_label": {
+                "var_A": "Visual/hearing stimulus detecting the falling cup (seeing/hearing the cup fall)",
+                "var_B": "Aisha recognizes the stimulus and moves her hands to avoid the cup",
+                "var_C": "Identification of the stimulus as visual/hearing detection of the falling cup"
+            },
+            "raw_edges_by_id": [
+                {
+                    "source": "var_A",
+                    "target": "var_B"
+                },
+                {
+                    "source": "var_B",
+                    "target": "var_C"
+                }
+            ]
+        }
+    },
+    {
+        "question_id": "HB.24b1.138.1",
+        "graph": {
+            "nodes": [
+                "Presence of a hinge joint in the arm used during throwing",
+                "Hinge joint moves in a back-and-forth motion",
+                "Throwing action utilizes joint movement"
+            ],
+            "edges": [],
+            "adjacency_list": {
+                "Presence of a hinge joint in the arm used during throwing": [],
+                "Hinge joint moves in a back-and-forth motion": [],
+                "Throwing action utilizes joint movement": []
+            },
+            "node_categories": {
+                "Presence of a hinge joint in the arm used during throwing": "Question Context or Given Information",
+                "Hinge joint moves in a back-and-forth motion": "Question Context or Given Information",
+                "Throwing action utilizes joint movement": "Not relevant"
+            },
+            "category_to_nodes": {
+                "Question Context or Given Information": [
+                    "Presence of a hinge joint in the arm used during throwing",
+                    "Hinge joint moves in a back-and-forth motion"
+                ],
+                "Not relevant": [
+                    "Throwing action utilizes joint movement"
+                ]
+            },
+            "node_id_to_label": {
+                "var_A": "Presence of a hinge joint in the arm used during throwing",
+                "var_B": "Hinge joint moves in a back-and-forth motion",
+                "var_C": "Throwing action utilizes joint movement"
+            },
+            "raw_edges_by_id": []
+        }
+    },
+    {
+        "question_id": "HB.24b2.146.1",
+        "graph": {
+            "nodes": [
+                "Ball-and-socket joint is the joint type being considered",
+                "Ball-and-socket joint allows rotational movement",
+                "Ball-and-socket joint allows movement in all directions",
+                "During ball-throwing, the joint moves up-down, back-and-forth, and side-to-side"
+            ],
+            "edges": [
+                [
+                    "Ball-and-socket joint is the joint type being considered",
+                    "Ball-and-socket joint allows rotational movement"
+                ],
+                [
+                    "Ball-and-socket joint allows rotational movement",
+                    "During ball-throwing, the joint moves up-down, back-and-forth, and side-to-side"
+                ],
+                [
+                    "Ball-and-socket joint is the joint type being considered",
+                    "Ball-and-socket joint allows movement in all directions"
+                ],
+                [
+                    "Ball-and-socket joint allows movement in all directions",
+                    "During ball-throwing, the joint moves up-down, back-and-forth, and side-to-side"
+                ]
+            ],
+            "adjacency_list": {
+                "Ball-and-socket joint is the joint type being considered": [
+                    "Ball-and-socket joint allows rotational movement",
+                    "Ball-and-socket joint allows movement in all directions"
+                ],
+                "Ball-and-socket joint allows rotational movement": [
+                    "During ball-throwing, the joint moves up-down, back-and-forth, and side-to-side"
+                ],
+                "Ball-and-socket joint allows movement in all directions": [
+                    "During ball-throwing, the joint moves up-down, back-and-forth, and side-to-side"
+                ],
+                "During ball-throwing, the joint moves up-down, back-and-forth, and side-to-side": []
+            },
+            "node_categories": {
+                "Ball-and-socket joint is the joint type being considered": "Question Context or Given Information",
+                "Ball-and-socket joint allows rotational movement": "Student's Explanation or Mechanism",
+                "Ball-and-socket joint allows movement in all directions": "Student's Explanation or Mechanism",
+                "During ball-throwing, the joint moves up-down, back-and-forth, and side-to-side": "Student's Conclusion"
+            },
+            "category_to_nodes": {
+                "Question Context or Given Information": [
+                    "Ball-and-socket joint is the joint type being considered"
+                ],
+                "Student's Explanation or Mechanism": [
+                    "Ball-and-socket joint allows rotational movement",
+                    "Ball-and-socket joint allows movement in all directions"
+                ],
+                "Student's Conclusion": [
+                    "During ball-throwing, the joint moves up-down, back-and-forth, and side-to-side"
+                ]
+            },
+            "node_id_to_label": {
+                "var_A": "Ball-and-socket joint is the joint type being considered",
+                "var_B": "Ball-and-socket joint allows rotational movement",
+                "var_C": "Ball-and-socket joint allows movement in all directions",
+                "var_D": "During ball-throwing, the joint moves up-down, back-and-forth, and side-to-side"
+            },
+            "raw_edges_by_id": [
+                {
+                    "source": "var_A",
+                    "target": "var_B"
+                },
+                {
+                    "source": "var_B",
+                    "target": "var_D"
+                },
+                {
+                    "source": "var_A",
+                    "target": "var_C"
+                },
+                {
+                    "source": "var_C",
+                    "target": "var_D"
+                }
+            ]
+        }
+    },
+    {
+        "question_id": "HB.34.147.1",
+        "graph": {
+            "nodes": [
+                "Leg bones carry a lot of weight (mechanism)",
+                "Leg bones are large (conclusion)"
+            ],
+            "edges": [
+                [
+                    "Leg bones carry a lot of weight (mechanism)",
+                    "Leg bones are large (conclusion)"
+                ]
+            ],
+            "adjacency_list": {
+                "Leg bones carry a lot of weight (mechanism)": [
+                    "Leg bones are large (conclusion)"
+                ],
+                "Leg bones are large (conclusion)": []
+            },
+            "node_categories": {
+                "Leg bones carry a lot of weight (mechanism)": "Question Context or Given Information",
+                "Leg bones are large (conclusion)": "Question Context or Given Information"
+            },
+            "category_to_nodes": {
+                "Question Context or Given Information": [
+                    "Leg bones carry a lot of weight (mechanism)",
+                    "Leg bones are large (conclusion)"
+                ]
+            },
+            "node_id_to_label": {
+                "var_A": "Leg bones carry a lot of weight (mechanism)",
+                "var_B": "Leg bones are large (conclusion)"
+            },
+            "raw_edges_by_id": [
+                {
+                    "source": "var_A",
+                    "target": "var_B"
+                }
+            ]
+        }
+    }
+]

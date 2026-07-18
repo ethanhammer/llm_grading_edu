@@ -1,0 +1,2301 @@
+[
+    {
+        "question_id": "EM.16b.189.1",
+        "graph": {
+            "nodes": [
+                "Topaz cannot be scratched by fingernail, penny, or paperclip",
+                "At least one tool can scratch minerals X, Y, or Z",
+                "Hardness of a mineral is determined by resistance to scratching",
+                "Topaz has higher scratch resistance than X, Y, and Z",
+                "Inability of tools to scratch implies harder mineral",
+                "Topaz is the hardest of the 4 minerals"
+            ],
+            "edges": [
+                [
+                    "Topaz cannot be scratched by fingernail, penny, or paperclip",
+                    "Inability of tools to scratch implies harder mineral"
+                ],
+                [
+                    "Inability of tools to scratch implies harder mineral",
+                    "Topaz is the hardest of the 4 minerals"
+                ],
+                [
+                    "At least one tool can scratch minerals X, Y, or Z",
+                    "Topaz has higher scratch resistance than X, Y, and Z"
+                ],
+                [
+                    "Hardness of a mineral is determined by resistance to scratching",
+                    "Topaz has higher scratch resistance than X, Y, and Z"
+                ],
+                [
+                    "Topaz has higher scratch resistance than X, Y, and Z",
+                    "Topaz is the hardest of the 4 minerals"
+                ]
+            ],
+            "adjacency_list": {
+                "Topaz cannot be scratched by fingernail, penny, or paperclip": [
+                    "Inability of tools to scratch implies harder mineral"
+                ],
+                "At least one tool can scratch minerals X, Y, or Z": [
+                    "Topaz has higher scratch resistance than X, Y, and Z"
+                ],
+                "Hardness of a mineral is determined by resistance to scratching": [
+                    "Topaz has higher scratch resistance than X, Y, and Z"
+                ],
+                "Topaz has higher scratch resistance than X, Y, and Z": [
+                    "Topaz is the hardest of the 4 minerals"
+                ],
+                "Inability of tools to scratch implies harder mineral": [
+                    "Topaz is the hardest of the 4 minerals"
+                ],
+                "Topaz is the hardest of the 4 minerals": []
+            },
+            "node_categories": {
+                "Topaz cannot be scratched by fingernail, penny, or paperclip": "Question Context or Given Information",
+                "At least one tool can scratch minerals X, Y, or Z": "Question Context or Given Information",
+                "Hardness of a mineral is determined by resistance to scratching": "Question Context or Given Information",
+                "Topaz has higher scratch resistance than X, Y, and Z": "Question Context or Given Information",
+                "Inability of tools to scratch implies harder mineral": "Question Context or Given Information",
+                "Topaz is the hardest of the 4 minerals": "Question Context or Given Information"
+            },
+            "category_to_nodes": {
+                "Question Context or Given Information": [
+                    "Topaz cannot be scratched by fingernail, penny, or paperclip",
+                    "At least one tool can scratch minerals X, Y, or Z",
+                    "Hardness of a mineral is determined by resistance to scratching",
+                    "Topaz has higher scratch resistance than X, Y, and Z",
+                    "Inability of tools to scratch implies harder mineral",
+                    "Topaz is the hardest of the 4 minerals"
+                ]
+            },
+            "node_id_to_label": {
+                "var_A": "Topaz cannot be scratched by fingernail, penny, or paperclip",
+                "var_B": "At least one tool can scratch minerals X, Y, or Z",
+                "var_C": "Hardness of a mineral is determined by resistance to scratching",
+                "var_D": "Topaz has higher scratch resistance than X, Y, and Z",
+                "var_E": "Inability of tools to scratch implies harder mineral",
+                "var_F": "Topaz is the hardest of the 4 minerals"
+            },
+            "raw_edges_by_id": [
+                {
+                    "source": "var_A",
+                    "target": "var_E"
+                },
+                {
+                    "source": "var_E",
+                    "target": "var_F"
+                },
+                {
+                    "source": "var_B",
+                    "target": "var_D"
+                },
+                {
+                    "source": "var_C",
+                    "target": "var_D"
+                },
+                {
+                    "source": "var_D",
+                    "target": "var_F"
+                }
+            ]
+        }
+    },
+    {
+        "question_id": "EM.21a.139.1",
+        "graph": {
+            "nodes": [
+                "Two minerals available for testing, one brown and one black.",
+                "Rubbing or scratching the minerals against each other to test their interaction.",
+                "Observation of whether one mineral creates a visible scratch on the other.",
+                "Conclusion that the mineral capable of scratching the other is harder."
+            ],
+            "edges": [
+                [
+                    "Rubbing or scratching the minerals against each other to test their interaction.",
+                    "Observation of whether one mineral creates a visible scratch on the other."
+                ],
+                [
+                    "Observation of whether one mineral creates a visible scratch on the other.",
+                    "Conclusion that the mineral capable of scratching the other is harder."
+                ]
+            ],
+            "adjacency_list": {
+                "Two minerals available for testing, one brown and one black.": [],
+                "Rubbing or scratching the minerals against each other to test their interaction.": [
+                    "Observation of whether one mineral creates a visible scratch on the other."
+                ],
+                "Observation of whether one mineral creates a visible scratch on the other.": [
+                    "Conclusion that the mineral capable of scratching the other is harder."
+                ],
+                "Conclusion that the mineral capable of scratching the other is harder.": []
+            },
+            "node_categories": {
+                "Two minerals available for testing, one brown and one black.": "Question Context or Given Information",
+                "Rubbing or scratching the minerals against each other to test their interaction.": "Question Context or Given Information",
+                "Observation of whether one mineral creates a visible scratch on the other.": "Question Context or Given Information",
+                "Conclusion that the mineral capable of scratching the other is harder.": "Question Context or Given Information"
+            },
+            "category_to_nodes": {
+                "Question Context or Given Information": [
+                    "Two minerals available for testing, one brown and one black.",
+                    "Rubbing or scratching the minerals against each other to test their interaction.",
+                    "Observation of whether one mineral creates a visible scratch on the other.",
+                    "Conclusion that the mineral capable of scratching the other is harder."
+                ]
+            },
+            "node_id_to_label": {
+                "var_A": "Two minerals available for testing, one brown and one black.",
+                "var_B": "Rubbing or scratching the minerals against each other to test their interaction.",
+                "var_C": "Observation of whether one mineral creates a visible scratch on the other.",
+                "var_D": "Conclusion that the mineral capable of scratching the other is harder."
+            },
+            "raw_edges_by_id": [
+                {
+                    "source": "var_B",
+                    "target": "var_C"
+                },
+                {
+                    "source": "var_C",
+                    "target": "var_D"
+                }
+            ]
+        }
+    },
+    {
+        "question_id": "EM.21b.101.1",
+        "graph": {
+            "nodes": [
+                "Black Mineral (Given Information)",
+                "Brown Mineral (Given Information)",
+                "Scratch Test - Applying the scratch test to compare mineral hardness",
+                "Scratch Occurrence - The harder mineral leaves a scratch on the less hard mineral",
+                "Conclusion - The mineral that causes a scratch is the harder one"
+            ],
+            "edges": [
+                [
+                    "Scratch Test - Applying the scratch test to compare mineral hardness",
+                    "Scratch Occurrence - The harder mineral leaves a scratch on the less hard mineral"
+                ],
+                [
+                    "Scratch Occurrence - The harder mineral leaves a scratch on the less hard mineral",
+                    "Conclusion - The mineral that causes a scratch is the harder one"
+                ]
+            ],
+            "adjacency_list": {
+                "Black Mineral (Given Information)": [],
+                "Brown Mineral (Given Information)": [],
+                "Scratch Test - Applying the scratch test to compare mineral hardness": [
+                    "Scratch Occurrence - The harder mineral leaves a scratch on the less hard mineral"
+                ],
+                "Scratch Occurrence - The harder mineral leaves a scratch on the less hard mineral": [
+                    "Conclusion - The mineral that causes a scratch is the harder one"
+                ],
+                "Conclusion - The mineral that causes a scratch is the harder one": []
+            },
+            "node_categories": {
+                "Black Mineral (Given Information)": "Question Context or Given Information",
+                "Brown Mineral (Given Information)": "Question Context or Given Information",
+                "Scratch Test - Applying the scratch test to compare mineral hardness": "Student's Explanation or Mechanism",
+                "Scratch Occurrence - The harder mineral leaves a scratch on the less hard mineral": "Student's Explanation or Mechanism",
+                "Conclusion - The mineral that causes a scratch is the harder one": "Student's Explanation or Mechanism"
+            },
+            "category_to_nodes": {
+                "Question Context or Given Information": [
+                    "Black Mineral (Given Information)",
+                    "Brown Mineral (Given Information)"
+                ],
+                "Student's Explanation or Mechanism": [
+                    "Scratch Test - Applying the scratch test to compare mineral hardness",
+                    "Scratch Occurrence - The harder mineral leaves a scratch on the less hard mineral",
+                    "Conclusion - The mineral that causes a scratch is the harder one"
+                ]
+            },
+            "node_id_to_label": {
+                "var_A": "Black Mineral (Given Information)",
+                "var_B": "Brown Mineral (Given Information)",
+                "var_C": "Scratch Test - Applying the scratch test to compare mineral hardness",
+                "var_D": "Scratch Occurrence - The harder mineral leaves a scratch on the less hard mineral",
+                "var_E": "Conclusion - The mineral that causes a scratch is the harder one"
+            },
+            "raw_edges_by_id": [
+                {
+                    "source": "var_C",
+                    "target": "var_D"
+                },
+                {
+                    "source": "var_D",
+                    "target": "var_E"
+                }
+            ]
+        }
+    },
+    {
+        "question_id": "EM.26.104.1",
+        "graph": {
+            "nodes": [
+                "Water evaporation from saltwater",
+                "Crystal formation mechanism",
+                "Square-shaped crystals",
+                "X-shaped crystal pattern on top surfaces",
+                "Overlapping square pattern characteristic",
+                "Feather-like micro-texture appearance"
+            ],
+            "edges": [
+                [
+                    "Water evaporation from saltwater",
+                    "Crystal formation mechanism"
+                ],
+                [
+                    "Crystal formation mechanism",
+                    "Square-shaped crystals"
+                ],
+                [
+                    "Water evaporation from saltwater",
+                    "Overlapping square pattern characteristic"
+                ],
+                [
+                    "Overlapping square pattern characteristic",
+                    "Feather-like micro-texture appearance"
+                ],
+                [
+                    "Square-shaped crystals",
+                    "X-shaped crystal pattern on top surfaces"
+                ],
+                [
+                    "Overlapping square pattern characteristic",
+                    "Square-shaped crystals"
+                ]
+            ],
+            "adjacency_list": {
+                "Water evaporation from saltwater": [
+                    "Crystal formation mechanism",
+                    "Overlapping square pattern characteristic"
+                ],
+                "Crystal formation mechanism": [
+                    "Square-shaped crystals"
+                ],
+                "Square-shaped crystals": [
+                    "X-shaped crystal pattern on top surfaces"
+                ],
+                "X-shaped crystal pattern on top surfaces": [],
+                "Overlapping square pattern characteristic": [
+                    "Feather-like micro-texture appearance",
+                    "Square-shaped crystals"
+                ],
+                "Feather-like micro-texture appearance": []
+            },
+            "node_categories": {
+                "Water evaporation from saltwater": "Question Context or Given Information",
+                "Crystal formation mechanism": "Question Context or Given Information",
+                "Square-shaped crystals": "Question Context or Given Information",
+                "X-shaped crystal pattern on top surfaces": "Question Context or Given Information",
+                "Overlapping square pattern characteristic": "Question Context or Given Information",
+                "Feather-like micro-texture appearance": "Question Context or Given Information"
+            },
+            "category_to_nodes": {
+                "Question Context or Given Information": [
+                    "Water evaporation from saltwater",
+                    "Crystal formation mechanism",
+                    "Square-shaped crystals",
+                    "X-shaped crystal pattern on top surfaces",
+                    "Overlapping square pattern characteristic",
+                    "Feather-like micro-texture appearance"
+                ]
+            },
+            "node_id_to_label": {
+                "var_A": "Water evaporation from saltwater",
+                "var_B": "Crystal formation mechanism",
+                "var_C": "Square-shaped crystals",
+                "var_D": "X-shaped crystal pattern on top surfaces",
+                "var_E": "Overlapping square pattern characteristic",
+                "var_F": "Feather-like micro-texture appearance"
+            },
+            "raw_edges_by_id": [
+                {
+                    "source": "var_A",
+                    "target": "var_B"
+                },
+                {
+                    "source": "var_B",
+                    "target": "var_C"
+                },
+                {
+                    "source": "var_A",
+                    "target": "var_E"
+                },
+                {
+                    "source": "var_E",
+                    "target": "var_F"
+                },
+                {
+                    "source": "var_C",
+                    "target": "var_D"
+                },
+                {
+                    "source": "var_E",
+                    "target": "var_C"
+                }
+            ]
+        }
+    },
+    {
+        "question_id": "EM.27b.454.1",
+        "graph": {
+            "nodes": [
+                "Rock contains calcite",
+                "Cold acid applied to rock",
+                "Chemical reaction between calcite and cold acid produces carbon dioxide (CO₂)",
+                "Observation of many tiny bubbles (fizzing) from the rock"
+            ],
+            "edges": [
+                [
+                    "Rock contains calcite",
+                    "Chemical reaction between calcite and cold acid produces carbon dioxide (CO₂)"
+                ],
+                [
+                    "Cold acid applied to rock",
+                    "Chemical reaction between calcite and cold acid produces carbon dioxide (CO₂)"
+                ],
+                [
+                    "Chemical reaction between calcite and cold acid produces carbon dioxide (CO₂)",
+                    "Observation of many tiny bubbles (fizzing) from the rock"
+                ]
+            ],
+            "adjacency_list": {
+                "Rock contains calcite": [
+                    "Chemical reaction between calcite and cold acid produces carbon dioxide (CO₂)"
+                ],
+                "Cold acid applied to rock": [
+                    "Chemical reaction between calcite and cold acid produces carbon dioxide (CO₂)"
+                ],
+                "Chemical reaction between calcite and cold acid produces carbon dioxide (CO₂)": [
+                    "Observation of many tiny bubbles (fizzing) from the rock"
+                ],
+                "Observation of many tiny bubbles (fizzing) from the rock": []
+            },
+            "node_categories": {
+                "Rock contains calcite": "Question Context or Given Information",
+                "Cold acid applied to rock": "Question Context or Given Information",
+                "Chemical reaction between calcite and cold acid produces carbon dioxide (CO₂)": "Student's Explanation or Mechanism",
+                "Observation of many tiny bubbles (fizzing) from the rock": "Student's Conclusion"
+            },
+            "category_to_nodes": {
+                "Question Context or Given Information": [
+                    "Rock contains calcite",
+                    "Cold acid applied to rock"
+                ],
+                "Student's Explanation or Mechanism": [
+                    "Chemical reaction between calcite and cold acid produces carbon dioxide (CO₂)"
+                ],
+                "Student's Conclusion": [
+                    "Observation of many tiny bubbles (fizzing) from the rock"
+                ]
+            },
+            "node_id_to_label": {
+                "var_A": "Rock contains calcite",
+                "var_B": "Cold acid applied to rock",
+                "var_C": "Chemical reaction between calcite and cold acid produces carbon dioxide (CO₂)",
+                "var_D": "Observation of many tiny bubbles (fizzing) from the rock"
+            },
+            "raw_edges_by_id": [
+                {
+                    "source": "var_A",
+                    "target": "var_C"
+                },
+                {
+                    "source": "var_B",
+                    "target": "var_C"
+                },
+                {
+                    "source": "var_C",
+                    "target": "var_D"
+                }
+            ]
+        }
+    },
+    {
+        "question_id": "EM.35.387.1",
+        "graph": {
+            "nodes": [
+                "Carrie performs a scratch test to compare hardness of penny and nickel",
+                "Scratch test results: whether penny scratches nickel or nickel scratches penny",
+                "Harder material scratches softer material",
+                "Penny causes scratch on nickel",
+                "Nickel causes scratch on penny",
+                "Conclusion: Penny is harder",
+                "Conclusion: Nickel is harder"
+            ],
+            "edges": [
+                [
+                    "Carrie performs a scratch test to compare hardness of penny and nickel",
+                    "Scratch test results: whether penny scratches nickel or nickel scratches penny"
+                ],
+                [
+                    "Scratch test results: whether penny scratches nickel or nickel scratches penny",
+                    "Harder material scratches softer material"
+                ],
+                [
+                    "Harder material scratches softer material",
+                    "Penny causes scratch on nickel"
+                ],
+                [
+                    "Penny causes scratch on nickel",
+                    "Conclusion: Penny is harder"
+                ],
+                [
+                    "Harder material scratches softer material",
+                    "Nickel causes scratch on penny"
+                ],
+                [
+                    "Nickel causes scratch on penny",
+                    "Conclusion: Nickel is harder"
+                ]
+            ],
+            "adjacency_list": {
+                "Carrie performs a scratch test to compare hardness of penny and nickel": [
+                    "Scratch test results: whether penny scratches nickel or nickel scratches penny"
+                ],
+                "Scratch test results: whether penny scratches nickel or nickel scratches penny": [
+                    "Harder material scratches softer material"
+                ],
+                "Harder material scratches softer material": [
+                    "Penny causes scratch on nickel",
+                    "Nickel causes scratch on penny"
+                ],
+                "Penny causes scratch on nickel": [
+                    "Conclusion: Penny is harder"
+                ],
+                "Nickel causes scratch on penny": [
+                    "Conclusion: Nickel is harder"
+                ],
+                "Conclusion: Penny is harder": [],
+                "Conclusion: Nickel is harder": []
+            },
+            "node_categories": {
+                "Carrie performs a scratch test to compare hardness of penny and nickel": "Question Context or Given Information",
+                "Scratch test results: whether penny scratches nickel or nickel scratches penny": "Question Context or Given Information",
+                "Harder material scratches softer material": "Student's Conclusion",
+                "Penny causes scratch on nickel": "Student's Conclusion",
+                "Nickel causes scratch on penny": "Student's Conclusion",
+                "Conclusion: Penny is harder": "Student's Conclusion",
+                "Conclusion: Nickel is harder": "Student's Conclusion"
+            },
+            "category_to_nodes": {
+                "Question Context or Given Information": [
+                    "Carrie performs a scratch test to compare hardness of penny and nickel",
+                    "Scratch test results: whether penny scratches nickel or nickel scratches penny"
+                ],
+                "Student's Conclusion": [
+                    "Harder material scratches softer material",
+                    "Penny causes scratch on nickel",
+                    "Nickel causes scratch on penny",
+                    "Conclusion: Penny is harder",
+                    "Conclusion: Nickel is harder"
+                ]
+            },
+            "node_id_to_label": {
+                "var_A": "Carrie performs a scratch test to compare hardness of penny and nickel",
+                "var_B": "Scratch test results: whether penny scratches nickel or nickel scratches penny",
+                "var_C": "Harder material scratches softer material",
+                "var_D": "Penny causes scratch on nickel",
+                "var_E": "Nickel causes scratch on penny",
+                "var_F": "Conclusion: Penny is harder",
+                "var_G": "Conclusion: Nickel is harder"
+            },
+            "raw_edges_by_id": [
+                {
+                    "source": "var_A",
+                    "target": "var_B"
+                },
+                {
+                    "source": "var_B",
+                    "target": "var_C"
+                },
+                {
+                    "source": "var_C",
+                    "target": "var_D"
+                },
+                {
+                    "source": "var_D",
+                    "target": "var_F"
+                },
+                {
+                    "source": "var_C",
+                    "target": "var_E"
+                },
+                {
+                    "source": "var_E",
+                    "target": "var_G"
+                }
+            ]
+        }
+    },
+    {
+        "question_id": "EM.43b.387.1",
+        "graph": {
+            "nodes": [
+                "Using vinegar as the acid to test for calcite",
+                "Applying the vinegar to the rock sample",
+                "Calcite reacts with vinegar to produce carbon dioxide gas (fizzing)",
+                "Observation of fizzing/bubbling when vinegar is applied",
+                "Conclusion that the rock sample contains calcite"
+            ],
+            "edges": [
+                [
+                    "Using vinegar as the acid to test for calcite",
+                    "Applying the vinegar to the rock sample"
+                ],
+                [
+                    "Applying the vinegar to the rock sample",
+                    "Calcite reacts with vinegar to produce carbon dioxide gas (fizzing)"
+                ],
+                [
+                    "Calcite reacts with vinegar to produce carbon dioxide gas (fizzing)",
+                    "Observation of fizzing/bubbling when vinegar is applied"
+                ],
+                [
+                    "Observation of fizzing/bubbling when vinegar is applied",
+                    "Conclusion that the rock sample contains calcite"
+                ]
+            ],
+            "adjacency_list": {
+                "Using vinegar as the acid to test for calcite": [
+                    "Applying the vinegar to the rock sample"
+                ],
+                "Applying the vinegar to the rock sample": [
+                    "Calcite reacts with vinegar to produce carbon dioxide gas (fizzing)"
+                ],
+                "Calcite reacts with vinegar to produce carbon dioxide gas (fizzing)": [
+                    "Observation of fizzing/bubbling when vinegar is applied"
+                ],
+                "Observation of fizzing/bubbling when vinegar is applied": [
+                    "Conclusion that the rock sample contains calcite"
+                ],
+                "Conclusion that the rock sample contains calcite": []
+            },
+            "node_categories": {
+                "Using vinegar as the acid to test for calcite": "Question Context or Given Information",
+                "Applying the vinegar to the rock sample": "Question Context or Given Information",
+                "Calcite reacts with vinegar to produce carbon dioxide gas (fizzing)": "Student's Conclusion",
+                "Observation of fizzing/bubbling when vinegar is applied": "Student's Conclusion",
+                "Conclusion that the rock sample contains calcite": "Student's Conclusion"
+            },
+            "category_to_nodes": {
+                "Question Context or Given Information": [
+                    "Using vinegar as the acid to test for calcite",
+                    "Applying the vinegar to the rock sample"
+                ],
+                "Student's Conclusion": [
+                    "Calcite reacts with vinegar to produce carbon dioxide gas (fizzing)",
+                    "Observation of fizzing/bubbling when vinegar is applied",
+                    "Conclusion that the rock sample contains calcite"
+                ]
+            },
+            "node_id_to_label": {
+                "var_A": "Using vinegar as the acid to test for calcite",
+                "var_B": "Applying the vinegar to the rock sample",
+                "var_C": "Calcite reacts with vinegar to produce carbon dioxide gas (fizzing)",
+                "var_D": "Observation of fizzing/bubbling when vinegar is applied",
+                "var_E": "Conclusion that the rock sample contains calcite"
+            },
+            "raw_edges_by_id": [
+                {
+                    "source": "var_A",
+                    "target": "var_B"
+                },
+                {
+                    "source": "var_B",
+                    "target": "var_C"
+                },
+                {
+                    "source": "var_C",
+                    "target": "var_D"
+                },
+                {
+                    "source": "var_D",
+                    "target": "var_E"
+                }
+            ]
+        }
+    },
+    {
+        "question_id": "EM.45b.113.1",
+        "graph": {
+            "nodes": [
+                "Mixture of water and salt in the mock rocks sample (Question Condition)",
+                "Evaporation of water from the mixture (Scientific Mechanism)",
+                "Separation of solid salt from liquid water, resulting in pure salt (Expected Conclusion)"
+            ],
+            "edges": [
+                [
+                    "Mixture of water and salt in the mock rocks sample (Question Condition)",
+                    "Evaporation of water from the mixture (Scientific Mechanism)"
+                ],
+                [
+                    "Evaporation of water from the mixture (Scientific Mechanism)",
+                    "Separation of solid salt from liquid water, resulting in pure salt (Expected Conclusion)"
+                ]
+            ],
+            "adjacency_list": {
+                "Mixture of water and salt in the mock rocks sample (Question Condition)": [
+                    "Evaporation of water from the mixture (Scientific Mechanism)"
+                ],
+                "Evaporation of water from the mixture (Scientific Mechanism)": [
+                    "Separation of solid salt from liquid water, resulting in pure salt (Expected Conclusion)"
+                ],
+                "Separation of solid salt from liquid water, resulting in pure salt (Expected Conclusion)": []
+            },
+            "node_categories": {
+                "Mixture of water and salt in the mock rocks sample (Question Condition)": "Question Context or Given Information",
+                "Evaporation of water from the mixture (Scientific Mechanism)": "Student's Explanation or Mechanism",
+                "Separation of solid salt from liquid water, resulting in pure salt (Expected Conclusion)": "Student's Explanation or Mechanism"
+            },
+            "category_to_nodes": {
+                "Question Context or Given Information": [
+                    "Mixture of water and salt in the mock rocks sample (Question Condition)"
+                ],
+                "Student's Explanation or Mechanism": [
+                    "Evaporation of water from the mixture (Scientific Mechanism)",
+                    "Separation of solid salt from liquid water, resulting in pure salt (Expected Conclusion)"
+                ]
+            },
+            "node_id_to_label": {
+                "var_A": "Mixture of water and salt in the mock rocks sample (Question Condition)",
+                "var_B": "Evaporation of water from the mixture (Scientific Mechanism)",
+                "var_C": "Separation of solid salt from liquid water, resulting in pure salt (Expected Conclusion)"
+            },
+            "raw_edges_by_id": [
+                {
+                    "source": "var_A",
+                    "target": "var_B"
+                },
+                {
+                    "source": "var_B",
+                    "target": "var_C"
+                }
+            ]
+        }
+    },
+    {
+        "question_id": "EM.45c.386.1",
+        "graph": {
+            "nodes": [
+                "Crystals observed to have a square shape",
+                "Crystals observed to have X-shaped surface markings",
+                "Salt crystals typically exhibit square shapes with X-patterned surfaces",
+                "Conclusion that the crystals are identified as salt"
+            ],
+            "edges": [
+                [
+                    "Crystals observed to have a square shape",
+                    "Salt crystals typically exhibit square shapes with X-patterned surfaces"
+                ],
+                [
+                    "Crystals observed to have X-shaped surface markings",
+                    "Salt crystals typically exhibit square shapes with X-patterned surfaces"
+                ],
+                [
+                    "Salt crystals typically exhibit square shapes with X-patterned surfaces",
+                    "Conclusion that the crystals are identified as salt"
+                ]
+            ],
+            "adjacency_list": {
+                "Crystals observed to have a square shape": [
+                    "Salt crystals typically exhibit square shapes with X-patterned surfaces"
+                ],
+                "Crystals observed to have X-shaped surface markings": [
+                    "Salt crystals typically exhibit square shapes with X-patterned surfaces"
+                ],
+                "Salt crystals typically exhibit square shapes with X-patterned surfaces": [
+                    "Conclusion that the crystals are identified as salt"
+                ],
+                "Conclusion that the crystals are identified as salt": []
+            },
+            "node_categories": {
+                "Crystals observed to have a square shape": "Question Context or Given Information",
+                "Crystals observed to have X-shaped surface markings": "Question Context or Given Information",
+                "Salt crystals typically exhibit square shapes with X-patterned surfaces": "Student's Explanation or Mechanism",
+                "Conclusion that the crystals are identified as salt": "Student's Explanation or Mechanism"
+            },
+            "category_to_nodes": {
+                "Question Context or Given Information": [
+                    "Crystals observed to have a square shape",
+                    "Crystals observed to have X-shaped surface markings"
+                ],
+                "Student's Explanation or Mechanism": [
+                    "Salt crystals typically exhibit square shapes with X-patterned surfaces",
+                    "Conclusion that the crystals are identified as salt"
+                ]
+            },
+            "node_id_to_label": {
+                "var_A": "Crystals observed to have a square shape",
+                "var_B": "Crystals observed to have X-shaped surface markings",
+                "var_C": "Salt crystals typically exhibit square shapes with X-patterned surfaces",
+                "var_D": "Conclusion that the crystals are identified as salt"
+            },
+            "raw_edges_by_id": [
+                {
+                    "source": "var_A",
+                    "target": "var_C"
+                },
+                {
+                    "source": "var_B",
+                    "target": "var_C"
+                },
+                {
+                    "source": "var_C",
+                    "target": "var_D"
+                }
+            ]
+        }
+    },
+    {
+        "question_id": "EM.46.147.1",
+        "graph": {
+            "nodes": [
+                "Salt crystals are square in shape with little Xs",
+                "Calcite crystals are shaped like needles (long and skinny)",
+                "Crystals can be differentiated by observing their distinct shapes in the evaporation dish",
+                "Salt crystals have square shapes observable in evaporation dish",
+                "Calcite crystals have needle-like shapes observable in evaporation dish"
+            ],
+            "edges": [
+                [
+                    "Salt crystals are square in shape with little Xs",
+                    "Crystals can be differentiated by observing their distinct shapes in the evaporation dish"
+                ],
+                [
+                    "Calcite crystals are shaped like needles (long and skinny)",
+                    "Crystals can be differentiated by observing their distinct shapes in the evaporation dish"
+                ]
+            ],
+            "adjacency_list": {
+                "Salt crystals are square in shape with little Xs": [
+                    "Crystals can be differentiated by observing their distinct shapes in the evaporation dish"
+                ],
+                "Calcite crystals are shaped like needles (long and skinny)": [
+                    "Crystals can be differentiated by observing their distinct shapes in the evaporation dish"
+                ],
+                "Crystals can be differentiated by observing their distinct shapes in the evaporation dish": [],
+                "Salt crystals have square shapes observable in evaporation dish": [],
+                "Calcite crystals have needle-like shapes observable in evaporation dish": []
+            },
+            "node_categories": {
+                "Salt crystals are square in shape with little Xs": "Question Context or Given Information",
+                "Calcite crystals are shaped like needles (long and skinny)": "Question Context or Given Information",
+                "Crystals can be differentiated by observing their distinct shapes in the evaporation dish": "Question Context or Given Information",
+                "Salt crystals have square shapes observable in evaporation dish": "Question Context or Given Information",
+                "Calcite crystals have needle-like shapes observable in evaporation dish": "Question Context or Given Information"
+            },
+            "category_to_nodes": {
+                "Question Context or Given Information": [
+                    "Salt crystals are square in shape with little Xs",
+                    "Calcite crystals are shaped like needles (long and skinny)",
+                    "Crystals can be differentiated by observing their distinct shapes in the evaporation dish",
+                    "Salt crystals have square shapes observable in evaporation dish",
+                    "Calcite crystals have needle-like shapes observable in evaporation dish"
+                ]
+            },
+            "node_id_to_label": {
+                "var_A": "Salt crystals are square in shape with little Xs",
+                "var_B": "Calcite crystals are shaped like needles (long and skinny)",
+                "var_C": "Crystals can be differentiated by observing their distinct shapes in the evaporation dish",
+                "var_D": "Salt crystals have square shapes observable in evaporation dish",
+                "var_E": "Calcite crystals have needle-like shapes observable in evaporation dish"
+            },
+            "raw_edges_by_id": [
+                {
+                    "source": "var_A",
+                    "target": "var_C"
+                },
+                {
+                    "source": "var_B",
+                    "target": "var_C"
+                }
+            ]
+        }
+    },
+    {
+        "question_id": "EM.47.103.1",
+        "graph": {
+            "nodes": [
+                "Mixing sand and flour with water and allowing it to settle",
+                "Sand particles are larger in size",
+                "Flour particles are smaller in size",
+                "Larger sand particles settle faster due to increased inertia relative to fluid resistance",
+                "Smaller flour particles remain suspended for longer durations due to reduced inertia",
+                "Sand settles below flour, forming distinct sedimentation layers with water column"
+            ],
+            "edges": [
+                [
+                    "Sand particles are larger in size",
+                    "Larger sand particles settle faster due to increased inertia relative to fluid resistance"
+                ],
+                [
+                    "Flour particles are smaller in size",
+                    "Smaller flour particles remain suspended for longer durations due to reduced inertia"
+                ],
+                [
+                    "Larger sand particles settle faster due to increased inertia relative to fluid resistance",
+                    "Sand settles below flour, forming distinct sedimentation layers with water column"
+                ],
+                [
+                    "Smaller flour particles remain suspended for longer durations due to reduced inertia",
+                    "Sand settles below flour, forming distinct sedimentation layers with water column"
+                ]
+            ],
+            "adjacency_list": {
+                "Mixing sand and flour with water and allowing it to settle": [],
+                "Sand particles are larger in size": [
+                    "Larger sand particles settle faster due to increased inertia relative to fluid resistance"
+                ],
+                "Flour particles are smaller in size": [
+                    "Smaller flour particles remain suspended for longer durations due to reduced inertia"
+                ],
+                "Larger sand particles settle faster due to increased inertia relative to fluid resistance": [
+                    "Sand settles below flour, forming distinct sedimentation layers with water column"
+                ],
+                "Smaller flour particles remain suspended for longer durations due to reduced inertia": [
+                    "Sand settles below flour, forming distinct sedimentation layers with water column"
+                ],
+                "Sand settles below flour, forming distinct sedimentation layers with water column": []
+            },
+            "node_categories": {
+                "Mixing sand and flour with water and allowing it to settle": "Question Context or Given Information",
+                "Sand particles are larger in size": "Question Context or Given Information",
+                "Flour particles are smaller in size": "Question Context or Given Information",
+                "Larger sand particles settle faster due to increased inertia relative to fluid resistance": "Student's Explanation or Mechanism",
+                "Smaller flour particles remain suspended for longer durations due to reduced inertia": "Student's Explanation or Mechanism",
+                "Sand settles below flour, forming distinct sedimentation layers with water column": "Student's Conclusion"
+            },
+            "category_to_nodes": {
+                "Question Context or Given Information": [
+                    "Mixing sand and flour with water and allowing it to settle",
+                    "Sand particles are larger in size",
+                    "Flour particles are smaller in size"
+                ],
+                "Student's Explanation or Mechanism": [
+                    "Larger sand particles settle faster due to increased inertia relative to fluid resistance",
+                    "Smaller flour particles remain suspended for longer durations due to reduced inertia"
+                ],
+                "Student's Conclusion": [
+                    "Sand settles below flour, forming distinct sedimentation layers with water column"
+                ]
+            },
+            "node_id_to_label": {
+                "var_A": "Mixing sand and flour with water and allowing it to settle",
+                "var_B": "Sand particles are larger in size",
+                "var_C": "Flour particles are smaller in size",
+                "var_D": "Larger sand particles settle faster due to increased inertia relative to fluid resistance",
+                "var_E": "Smaller flour particles remain suspended for longer durations due to reduced inertia",
+                "var_F": "Sand settles below flour, forming distinct sedimentation layers with water column"
+            },
+            "raw_edges_by_id": [
+                {
+                    "source": "var_B",
+                    "target": "var_D"
+                },
+                {
+                    "source": "var_C",
+                    "target": "var_E"
+                },
+                {
+                    "source": "var_D",
+                    "target": "var_F"
+                },
+                {
+                    "source": "var_E",
+                    "target": "var_F"
+                }
+            ]
+        }
+    },
+    {
+        "question_id": "EM.48b.121.1",
+        "graph": {
+            "nodes": [
+                "Solution evaporation by Emily resulting in crystal formation",
+                "var_B",
+                "var_D"
+            ],
+            "edges": [
+                [
+                    "Solution evaporation by Emily resulting in crystal formation",
+                    "var_B"
+                ],
+                [
+                    "var_B",
+                    "var_D"
+                ]
+            ],
+            "adjacency_list": {
+                "Solution evaporation by Emily resulting in crystal formation": [
+                    "var_B"
+                ],
+                "var_B": [
+                    "var_D"
+                ],
+                "var_D": []
+            },
+            "node_categories": {
+                "Solution evaporation by Emily resulting in crystal formation": "Question Context or Given Information"
+            },
+            "category_to_nodes": {
+                "Question Context or Given Information": [
+                    "Solution evaporation by Emily resulting in crystal formation"
+                ]
+            },
+            "node_id_to_label": {
+                "var_A": "Solution evaporation by Emily resulting in crystal formation"
+            },
+            "raw_edges_by_id": [
+                {
+                    "source": "var_A",
+                    "target": "var_B"
+                },
+                {
+                    "source": "var_B",
+                    "target": "var_D"
+                }
+            ]
+        }
+    },
+    {
+        "question_id": "FN.17a.119.1",
+        "graph": {
+            "nodes": [
+                "Adding water and yeast to the food sample",
+                "Incubating the mixture in a warm water bath",
+                "Fizzing and bubbling observed during the reaction",
+                "Yeast metabolizes sugar anaerobically to produce carbon dioxide gas",
+                "The food contains sugar (acid is not indicated)"
+            ],
+            "edges": [
+                [
+                    "Adding water and yeast to the food sample",
+                    "Yeast metabolizes sugar anaerobically to produce carbon dioxide gas"
+                ],
+                [
+                    "Incubating the mixture in a warm water bath",
+                    "Yeast metabolizes sugar anaerobically to produce carbon dioxide gas"
+                ],
+                [
+                    "Yeast metabolizes sugar anaerobically to produce carbon dioxide gas",
+                    "Fizzing and bubbling observed during the reaction"
+                ],
+                [
+                    "Fizzing and bubbling observed during the reaction",
+                    "The food contains sugar (acid is not indicated)"
+                ]
+            ],
+            "adjacency_list": {
+                "Adding water and yeast to the food sample": [
+                    "Yeast metabolizes sugar anaerobically to produce carbon dioxide gas"
+                ],
+                "Incubating the mixture in a warm water bath": [
+                    "Yeast metabolizes sugar anaerobically to produce carbon dioxide gas"
+                ],
+                "Fizzing and bubbling observed during the reaction": [
+                    "The food contains sugar (acid is not indicated)"
+                ],
+                "Yeast metabolizes sugar anaerobically to produce carbon dioxide gas": [
+                    "Fizzing and bubbling observed during the reaction"
+                ],
+                "The food contains sugar (acid is not indicated)": []
+            },
+            "node_categories": {
+                "Adding water and yeast to the food sample": "Question Context or Given Information",
+                "Incubating the mixture in a warm water bath": "Question Context or Given Information",
+                "Fizzing and bubbling observed during the reaction": "Not relevant",
+                "Yeast metabolizes sugar anaerobically to produce carbon dioxide gas": "Not relevant",
+                "The food contains sugar (acid is not indicated)": "Not relevant"
+            },
+            "category_to_nodes": {
+                "Question Context or Given Information": [
+                    "Adding water and yeast to the food sample",
+                    "Incubating the mixture in a warm water bath"
+                ],
+                "Not relevant": [
+                    "Fizzing and bubbling observed during the reaction",
+                    "Yeast metabolizes sugar anaerobically to produce carbon dioxide gas",
+                    "The food contains sugar (acid is not indicated)"
+                ]
+            },
+            "node_id_to_label": {
+                "var_A": "Adding water and yeast to the food sample",
+                "var_B": "Incubating the mixture in a warm water bath",
+                "var_C": "Fizzing and bubbling observed during the reaction",
+                "var_D": "Yeast metabolizes sugar anaerobically to produce carbon dioxide gas",
+                "var_E": "The food contains sugar (acid is not indicated)"
+            },
+            "raw_edges_by_id": [
+                {
+                    "source": "var_A",
+                    "target": "var_D"
+                },
+                {
+                    "source": "var_B",
+                    "target": "var_D"
+                },
+                {
+                    "source": "var_D",
+                    "target": "var_C"
+                },
+                {
+                    "source": "var_C",
+                    "target": "var_E"
+                }
+            ]
+        }
+    },
+    {
+        "question_id": "FN.17c.141.1",
+        "graph": {
+            "nodes": [
+                "Acid present in food sample (question condition)",
+                "Yeast, water, and food sample mixed and placed in warm water bath (question condition)",
+                "Gas (carbon dioxide) produced through acid-yeast reaction in warm environment (scientific mechanism)",
+                "Fizzing and bubbling observed (expected conclusion indicating acid presence)"
+            ],
+            "edges": [
+                [
+                    "Acid present in food sample (question condition)",
+                    "Gas (carbon dioxide) produced through acid-yeast reaction in warm environment (scientific mechanism)"
+                ],
+                [
+                    "Gas (carbon dioxide) produced through acid-yeast reaction in warm environment (scientific mechanism)",
+                    "Fizzing and bubbling observed (expected conclusion indicating acid presence)"
+                ]
+            ],
+            "adjacency_list": {
+                "Acid present in food sample (question condition)": [
+                    "Gas (carbon dioxide) produced through acid-yeast reaction in warm environment (scientific mechanism)"
+                ],
+                "Yeast, water, and food sample mixed and placed in warm water bath (question condition)": [],
+                "Gas (carbon dioxide) produced through acid-yeast reaction in warm environment (scientific mechanism)": [
+                    "Fizzing and bubbling observed (expected conclusion indicating acid presence)"
+                ],
+                "Fizzing and bubbling observed (expected conclusion indicating acid presence)": []
+            },
+            "node_categories": {
+                "Acid present in food sample (question condition)": "Question Context or Given Information",
+                "Yeast, water, and food sample mixed and placed in warm water bath (question condition)": "Question Context or Given Information",
+                "Gas (carbon dioxide) produced through acid-yeast reaction in warm environment (scientific mechanism)": "Student's Explanation or Mechanism",
+                "Fizzing and bubbling observed (expected conclusion indicating acid presence)": "Student's Explanation or Mechanism"
+            },
+            "category_to_nodes": {
+                "Question Context or Given Information": [
+                    "Acid present in food sample (question condition)",
+                    "Yeast, water, and food sample mixed and placed in warm water bath (question condition)"
+                ],
+                "Student's Explanation or Mechanism": [
+                    "Gas (carbon dioxide) produced through acid-yeast reaction in warm environment (scientific mechanism)",
+                    "Fizzing and bubbling observed (expected conclusion indicating acid presence)"
+                ]
+            },
+            "node_id_to_label": {
+                "var_A": "Acid present in food sample (question condition)",
+                "var_B": "Yeast, water, and food sample mixed and placed in warm water bath (question condition)",
+                "var_C": "Gas (carbon dioxide) produced through acid-yeast reaction in warm environment (scientific mechanism)",
+                "var_D": "Fizzing and bubbling observed (expected conclusion indicating acid presence)"
+            },
+            "raw_edges_by_id": [
+                {
+                    "source": "var_A",
+                    "target": "var_C"
+                },
+                {
+                    "source": "var_C",
+                    "target": "var_D"
+                }
+            ]
+        }
+    },
+    {
+        "question_id": "FN.19b.145.1",
+        "graph": {
+            "nodes": [
+                "Food contains more sugar",
+                "Food produces more gas during the experiment",
+                "More sugar causes more gas production",
+                "Higher volume tube reading or bag inflation",
+                "Identifies food with most sugar"
+            ],
+            "edges": [
+                [
+                    "Food contains more sugar",
+                    "More sugar causes more gas production"
+                ],
+                [
+                    "More sugar causes more gas production",
+                    "Food produces more gas during the experiment"
+                ],
+                [
+                    "Food produces more gas during the experiment",
+                    "Higher volume tube reading or bag inflation"
+                ],
+                [
+                    "Higher volume tube reading or bag inflation",
+                    "Identifies food with most sugar"
+                ]
+            ],
+            "adjacency_list": {
+                "Food contains more sugar": [
+                    "More sugar causes more gas production"
+                ],
+                "Food produces more gas during the experiment": [
+                    "Higher volume tube reading or bag inflation"
+                ],
+                "More sugar causes more gas production": [
+                    "Food produces more gas during the experiment"
+                ],
+                "Higher volume tube reading or bag inflation": [
+                    "Identifies food with most sugar"
+                ],
+                "Identifies food with most sugar": []
+            },
+            "node_categories": {
+                "Food contains more sugar": "Question Context or Given Information",
+                "Food produces more gas during the experiment": "Question Context or Given Information",
+                "More sugar causes more gas production": "Question Context or Given Information",
+                "Higher volume tube reading or bag inflation": "Question Context or Given Information",
+                "Identifies food with most sugar": "Question Context or Given Information"
+            },
+            "category_to_nodes": {
+                "Question Context or Given Information": [
+                    "Food contains more sugar",
+                    "Food produces more gas during the experiment",
+                    "More sugar causes more gas production",
+                    "Higher volume tube reading or bag inflation",
+                    "Identifies food with most sugar"
+                ]
+            },
+            "node_id_to_label": {
+                "var_A": "Food contains more sugar",
+                "var_B": "Food produces more gas during the experiment",
+                "var_C": "More sugar causes more gas production",
+                "var_D": "Higher volume tube reading or bag inflation",
+                "var_E": "Identifies food with most sugar"
+            },
+            "raw_edges_by_id": [
+                {
+                    "source": "var_A",
+                    "target": "var_C"
+                },
+                {
+                    "source": "var_C",
+                    "target": "var_B"
+                },
+                {
+                    "source": "var_B",
+                    "target": "var_D"
+                },
+                {
+                    "source": "var_D",
+                    "target": "var_E"
+                }
+            ]
+        }
+    },
+    {
+        "question_id": "FN.20a.228.1",
+        "graph": {
+            "nodes": [
+                "Measuring equal masses of walnuts and peanuts",
+                "Smashing samples uniformly on brown paper",
+                "Allowing equal drying time for samples",
+                "Fat transfer indicated by grease spot size",
+                "Comparative conclusion about fat content"
+            ],
+            "edges": [
+                [
+                    "Measuring equal masses of walnuts and peanuts",
+                    "Fat transfer indicated by grease spot size"
+                ],
+                [
+                    "Smashing samples uniformly on brown paper",
+                    "Fat transfer indicated by grease spot size"
+                ],
+                [
+                    "Allowing equal drying time for samples",
+                    "Fat transfer indicated by grease spot size"
+                ],
+                [
+                    "Fat transfer indicated by grease spot size",
+                    "Comparative conclusion about fat content"
+                ]
+            ],
+            "adjacency_list": {
+                "Measuring equal masses of walnuts and peanuts": [
+                    "Fat transfer indicated by grease spot size"
+                ],
+                "Smashing samples uniformly on brown paper": [
+                    "Fat transfer indicated by grease spot size"
+                ],
+                "Allowing equal drying time for samples": [
+                    "Fat transfer indicated by grease spot size"
+                ],
+                "Fat transfer indicated by grease spot size": [
+                    "Comparative conclusion about fat content"
+                ],
+                "Comparative conclusion about fat content": []
+            },
+            "node_categories": {
+                "Measuring equal masses of walnuts and peanuts": "Question Context or Given Information",
+                "Smashing samples uniformly on brown paper": "Question Context or Given Information",
+                "Allowing equal drying time for samples": "Question Context or Given Information",
+                "Fat transfer indicated by grease spot size": "Question Context or Given Information",
+                "Comparative conclusion about fat content": "Question Context or Given Information"
+            },
+            "category_to_nodes": {
+                "Question Context or Given Information": [
+                    "Measuring equal masses of walnuts and peanuts",
+                    "Smashing samples uniformly on brown paper",
+                    "Allowing equal drying time for samples",
+                    "Fat transfer indicated by grease spot size",
+                    "Comparative conclusion about fat content"
+                ]
+            },
+            "node_id_to_label": {
+                "var_A": "Measuring equal masses of walnuts and peanuts",
+                "var_B": "Smashing samples uniformly on brown paper",
+                "var_C": "Allowing equal drying time for samples",
+                "var_D": "Fat transfer indicated by grease spot size",
+                "var_E": "Comparative conclusion about fat content"
+            },
+            "raw_edges_by_id": [
+                {
+                    "source": "var_A",
+                    "target": "var_D"
+                },
+                {
+                    "source": "var_B",
+                    "target": "var_D"
+                },
+                {
+                    "source": "var_C",
+                    "target": "var_D"
+                },
+                {
+                    "source": "var_D",
+                    "target": "var_E"
+                }
+            ]
+        }
+    },
+    {
+        "question_id": "FN.20b.101.1",
+        "graph": {
+            "nodes": [
+                "Equal mass of walnuts and peanuts measured for comparison",
+                "Uniform smashing of samples on the same size area of brown paper",
+                "Same waiting time for both samples after crushing",
+                "Fat content in walnuts",
+                "Fat content in peanuts",
+                "Size of grease spot created by walnuts",
+                "Size of grease spot created by peanuts",
+                "Larger grease spot corresponds to higher fat content"
+            ],
+            "edges": [
+                [
+                    "Fat content in walnuts",
+                    "Size of grease spot created by walnuts"
+                ],
+                [
+                    "Fat content in peanuts",
+                    "Size of grease spot created by peanuts"
+                ],
+                [
+                    "Fat content in walnuts",
+                    "Larger grease spot corresponds to higher fat content"
+                ],
+                [
+                    "Fat content in peanuts",
+                    "Larger grease spot corresponds to higher fat content"
+                ],
+                [
+                    "Size of grease spot created by walnuts",
+                    "Larger grease spot corresponds to higher fat content"
+                ],
+                [
+                    "Size of grease spot created by peanuts",
+                    "Larger grease spot corresponds to higher fat content"
+                ]
+            ],
+            "adjacency_list": {
+                "Equal mass of walnuts and peanuts measured for comparison": [],
+                "Uniform smashing of samples on the same size area of brown paper": [],
+                "Same waiting time for both samples after crushing": [],
+                "Fat content in walnuts": [
+                    "Size of grease spot created by walnuts",
+                    "Larger grease spot corresponds to higher fat content"
+                ],
+                "Fat content in peanuts": [
+                    "Size of grease spot created by peanuts",
+                    "Larger grease spot corresponds to higher fat content"
+                ],
+                "Size of grease spot created by walnuts": [
+                    "Larger grease spot corresponds to higher fat content"
+                ],
+                "Size of grease spot created by peanuts": [
+                    "Larger grease spot corresponds to higher fat content"
+                ],
+                "Larger grease spot corresponds to higher fat content": []
+            },
+            "node_categories": {
+                "Equal mass of walnuts and peanuts measured for comparison": "Question Context or Given Information",
+                "Uniform smashing of samples on the same size area of brown paper": "Question Context or Given Information",
+                "Same waiting time for both samples after crushing": "Question Context or Given Information",
+                "Fat content in walnuts": "Student's Explanation or Mechanism",
+                "Fat content in peanuts": "Student's Explanation or Mechanism",
+                "Size of grease spot created by walnuts": "Student's Explanation or Mechanism",
+                "Size of grease spot created by peanuts": "Student's Explanation or Mechanism",
+                "Larger grease spot corresponds to higher fat content": "Student's Explanation or Mechanism"
+            },
+            "category_to_nodes": {
+                "Question Context or Given Information": [
+                    "Equal mass of walnuts and peanuts measured for comparison",
+                    "Uniform smashing of samples on the same size area of brown paper",
+                    "Same waiting time for both samples after crushing"
+                ],
+                "Student's Explanation or Mechanism": [
+                    "Fat content in walnuts",
+                    "Fat content in peanuts",
+                    "Size of grease spot created by walnuts",
+                    "Size of grease spot created by peanuts",
+                    "Larger grease spot corresponds to higher fat content"
+                ]
+            },
+            "node_id_to_label": {
+                "var_A": "Equal mass of walnuts and peanuts measured for comparison",
+                "var_B": "Uniform smashing of samples on the same size area of brown paper",
+                "var_C": "Same waiting time for both samples after crushing",
+                "var_D": "Fat content in walnuts",
+                "var_E": "Fat content in peanuts",
+                "var_F": "Size of grease spot created by walnuts",
+                "var_G": "Size of grease spot created by peanuts",
+                "var_H": "Larger grease spot corresponds to higher fat content"
+            },
+            "raw_edges_by_id": [
+                {
+                    "source": "var_D",
+                    "target": "var_F"
+                },
+                {
+                    "source": "var_E",
+                    "target": "var_G"
+                },
+                {
+                    "source": "var_D",
+                    "target": "var_H"
+                },
+                {
+                    "source": "var_E",
+                    "target": "var_H"
+                },
+                {
+                    "source": "var_F",
+                    "target": "var_H"
+                },
+                {
+                    "source": "var_G",
+                    "target": "var_H"
+                }
+            ]
+        }
+    },
+    {
+        "question_id": "FN.24b.111.1",
+        "graph": {
+            "nodes": [
+                "Gas produced by 4g pure sugar in sugar test",
+                "Gas produced by 4g Fruity Cream cookies in sugar test",
+                "Sugar test mechanism: higher sugar content produces more gas",
+                "Fruity Cream cookies are not pure sugar"
+            ],
+            "edges": [
+                [
+                    "Sugar test mechanism: higher sugar content produces more gas",
+                    "Fruity Cream cookies are not pure sugar"
+                ],
+                [
+                    "Gas produced by 4g Fruity Cream cookies in sugar test",
+                    "Fruity Cream cookies are not pure sugar"
+                ]
+            ],
+            "adjacency_list": {
+                "Gas produced by 4g pure sugar in sugar test": [],
+                "Gas produced by 4g Fruity Cream cookies in sugar test": [
+                    "Fruity Cream cookies are not pure sugar"
+                ],
+                "Sugar test mechanism: higher sugar content produces more gas": [
+                    "Fruity Cream cookies are not pure sugar"
+                ],
+                "Fruity Cream cookies are not pure sugar": []
+            },
+            "node_categories": {
+                "Gas produced by 4g pure sugar in sugar test": "Question Context or Given Information",
+                "Gas produced by 4g Fruity Cream cookies in sugar test": "Question Context or Given Information",
+                "Sugar test mechanism: higher sugar content produces more gas": "Student's Explanation or Mechanism",
+                "Fruity Cream cookies are not pure sugar": "Student's Conclusion"
+            },
+            "category_to_nodes": {
+                "Question Context or Given Information": [
+                    "Gas produced by 4g pure sugar in sugar test",
+                    "Gas produced by 4g Fruity Cream cookies in sugar test"
+                ],
+                "Student's Explanation or Mechanism": [
+                    "Sugar test mechanism: higher sugar content produces more gas"
+                ],
+                "Student's Conclusion": [
+                    "Fruity Cream cookies are not pure sugar"
+                ]
+            },
+            "node_id_to_label": {
+                "var_A": "Gas produced by 4g pure sugar in sugar test",
+                "var_B": "Gas produced by 4g Fruity Cream cookies in sugar test",
+                "var_C": "Sugar test mechanism: higher sugar content produces more gas",
+                "var_D": "Fruity Cream cookies are not pure sugar"
+            },
+            "raw_edges_by_id": [
+                {
+                    "source": "var_C",
+                    "target": "var_D"
+                },
+                {
+                    "source": "var_B",
+                    "target": "var_D"
+                }
+            ]
+        }
+    },
+    {
+        "question_id": "FN.24c.101.1",
+        "graph": {
+            "nodes": [
+                "Testing pure sugar as a control experiment",
+                "Measuring CO2 production from pure sugar during the sugar test",
+                "Establishing a control baseline for CO2 production",
+                "Comparing CO2 production between pure sugar and Fruity Cream cookies",
+                "Determining whether cookies are pure sugar based on gas production"
+            ],
+            "edges": [
+                [
+                    "Testing pure sugar as a control experiment",
+                    "Measuring CO2 production from pure sugar during the sugar test"
+                ],
+                [
+                    "Measuring CO2 production from pure sugar during the sugar test",
+                    "Establishing a control baseline for CO2 production"
+                ],
+                [
+                    "Establishing a control baseline for CO2 production",
+                    "Comparing CO2 production between pure sugar and Fruity Cream cookies"
+                ],
+                [
+                    "Comparing CO2 production between pure sugar and Fruity Cream cookies",
+                    "Determining whether cookies are pure sugar based on gas production"
+                ]
+            ],
+            "adjacency_list": {
+                "Testing pure sugar as a control experiment": [
+                    "Measuring CO2 production from pure sugar during the sugar test"
+                ],
+                "Measuring CO2 production from pure sugar during the sugar test": [
+                    "Establishing a control baseline for CO2 production"
+                ],
+                "Establishing a control baseline for CO2 production": [
+                    "Comparing CO2 production between pure sugar and Fruity Cream cookies"
+                ],
+                "Comparing CO2 production between pure sugar and Fruity Cream cookies": [
+                    "Determining whether cookies are pure sugar based on gas production"
+                ],
+                "Determining whether cookies are pure sugar based on gas production": []
+            },
+            "node_categories": {
+                "Testing pure sugar as a control experiment": "Question Context or Given Information",
+                "Measuring CO2 production from pure sugar during the sugar test": "Student's Explanation or Mechanism",
+                "Establishing a control baseline for CO2 production": "Student's Explanation or Mechanism",
+                "Comparing CO2 production between pure sugar and Fruity Cream cookies": "Student's Explanation or Mechanism",
+                "Determining whether cookies are pure sugar based on gas production": "Student's Conclusion"
+            },
+            "category_to_nodes": {
+                "Question Context or Given Information": [
+                    "Testing pure sugar as a control experiment"
+                ],
+                "Student's Explanation or Mechanism": [
+                    "Measuring CO2 production from pure sugar during the sugar test",
+                    "Establishing a control baseline for CO2 production",
+                    "Comparing CO2 production between pure sugar and Fruity Cream cookies"
+                ],
+                "Student's Conclusion": [
+                    "Determining whether cookies are pure sugar based on gas production"
+                ]
+            },
+            "node_id_to_label": {
+                "var_A": "Testing pure sugar as a control experiment",
+                "var_B": "Measuring CO2 production from pure sugar during the sugar test",
+                "var_C": "Establishing a control baseline for CO2 production",
+                "var_D": "Comparing CO2 production between pure sugar and Fruity Cream cookies",
+                "var_E": "Determining whether cookies are pure sugar based on gas production"
+            },
+            "raw_edges_by_id": [
+                {
+                    "source": "var_A",
+                    "target": "var_B"
+                },
+                {
+                    "source": "var_B",
+                    "target": "var_C"
+                },
+                {
+                    "source": "var_C",
+                    "target": "var_D"
+                },
+                {
+                    "source": "var_D",
+                    "target": "var_E"
+                }
+            ]
+        }
+    },
+    {
+        "question_id": "FN.27a.111.1",
+        "graph": {
+            "nodes": [
+                "Overly Orange requires 8 drops of indophenol to decolorize (Question Condition)",
+                "Luscious Lemon requires 13 drops of indophenol to decolorize (Question Condition)",
+                "Inverse relationship: Fewer drops of indophenol indicate higher vitamin C concentration (Scientific Explanation)",
+                "Fruitsnap requires 33 drops with no color change and not decolorize (Question Condition)",
+                "Overly Orange contains higher vitamin C than Luscious Lemon (Expected Conclusion)"
+            ],
+            "edges": [
+                [
+                    "Overly Orange requires 8 drops of indophenol to decolorize (Question Condition)",
+                    "Inverse relationship: Fewer drops of indophenol indicate higher vitamin C concentration (Scientific Explanation)"
+                ],
+                [
+                    "Luscious Lemon requires 13 drops of indophenol to decolorize (Question Condition)",
+                    "Inverse relationship: Fewer drops of indophenol indicate higher vitamin C concentration (Scientific Explanation)"
+                ],
+                [
+                    "Inverse relationship: Fewer drops of indophenol indicate higher vitamin C concentration (Scientific Explanation)",
+                    "Overly Orange contains higher vitamin C than Luscious Lemon (Expected Conclusion)"
+                ]
+            ],
+            "adjacency_list": {
+                "Overly Orange requires 8 drops of indophenol to decolorize (Question Condition)": [
+                    "Inverse relationship: Fewer drops of indophenol indicate higher vitamin C concentration (Scientific Explanation)"
+                ],
+                "Luscious Lemon requires 13 drops of indophenol to decolorize (Question Condition)": [
+                    "Inverse relationship: Fewer drops of indophenol indicate higher vitamin C concentration (Scientific Explanation)"
+                ],
+                "Inverse relationship: Fewer drops of indophenol indicate higher vitamin C concentration (Scientific Explanation)": [
+                    "Overly Orange contains higher vitamin C than Luscious Lemon (Expected Conclusion)"
+                ],
+                "Fruitsnap requires 33 drops with no color change and not decolorize (Question Condition)": [],
+                "Overly Orange contains higher vitamin C than Luscious Lemon (Expected Conclusion)": []
+            },
+            "node_categories": {
+                "Overly Orange requires 8 drops of indophenol to decolorize (Question Condition)": "Question Context or Given Information",
+                "Luscious Lemon requires 13 drops of indophenol to decolorize (Question Condition)": "Question Context or Given Information",
+                "Inverse relationship: Fewer drops of indophenol indicate higher vitamin C concentration (Scientific Explanation)": "Student's Conclusion",
+                "Fruitsnap requires 33 drops with no color change and not decolorize (Question Condition)": "Question Context or Given Information",
+                "Overly Orange contains higher vitamin C than Luscious Lemon (Expected Conclusion)": "Student's Conclusion"
+            },
+            "category_to_nodes": {
+                "Question Context or Given Information": [
+                    "Overly Orange requires 8 drops of indophenol to decolorize (Question Condition)",
+                    "Luscious Lemon requires 13 drops of indophenol to decolorize (Question Condition)",
+                    "Fruitsnap requires 33 drops with no color change and not decolorize (Question Condition)"
+                ],
+                "Student's Conclusion": [
+                    "Inverse relationship: Fewer drops of indophenol indicate higher vitamin C concentration (Scientific Explanation)",
+                    "Overly Orange contains higher vitamin C than Luscious Lemon (Expected Conclusion)"
+                ]
+            },
+            "node_id_to_label": {
+                "var_A": "Overly Orange requires 8 drops of indophenol to decolorize (Question Condition)",
+                "var_B": "Luscious Lemon requires 13 drops of indophenol to decolorize (Question Condition)",
+                "var_C": "Inverse relationship: Fewer drops of indophenol indicate higher vitamin C concentration (Scientific Explanation)",
+                "var_D": "Fruitsnap requires 33 drops with no color change and not decolorize (Question Condition)",
+                "var_E": "Overly Orange contains higher vitamin C than Luscious Lemon (Expected Conclusion)"
+            },
+            "raw_edges_by_id": [
+                {
+                    "source": "var_A",
+                    "target": "var_C"
+                },
+                {
+                    "source": "var_B",
+                    "target": "var_C"
+                },
+                {
+                    "source": "var_C",
+                    "target": "var_E"
+                }
+            ]
+        }
+    },
+    {
+        "question_id": "FN.27b.101.1",
+        "graph": {
+            "nodes": [
+                "Fruitsnap contains little or no vitamin C",
+                "Vitamin C causes the indophenol indicator to change color",
+                "Indophenol does not change color with Fruitsnap"
+            ],
+            "edges": [
+                [
+                    "Fruitsnap contains little or no vitamin C",
+                    "Indophenol does not change color with Fruitsnap"
+                ],
+                [
+                    "Vitamin C causes the indophenol indicator to change color",
+                    "Indophenol does not change color with Fruitsnap"
+                ]
+            ],
+            "adjacency_list": {
+                "Fruitsnap contains little or no vitamin C": [
+                    "Indophenol does not change color with Fruitsnap"
+                ],
+                "Vitamin C causes the indophenol indicator to change color": [
+                    "Indophenol does not change color with Fruitsnap"
+                ],
+                "Indophenol does not change color with Fruitsnap": []
+            },
+            "node_categories": {
+                "Fruitsnap contains little or no vitamin C": "Question Context or Given Information",
+                "Vitamin C causes the indophenol indicator to change color": "Student's Conclusion",
+                "Indophenol does not change color with Fruitsnap": "Student's Conclusion"
+            },
+            "category_to_nodes": {
+                "Question Context or Given Information": [
+                    "Fruitsnap contains little or no vitamin C"
+                ],
+                "Student's Conclusion": [
+                    "Vitamin C causes the indophenol indicator to change color",
+                    "Indophenol does not change color with Fruitsnap"
+                ]
+            },
+            "node_id_to_label": {
+                "var_A": "Fruitsnap contains little or no vitamin C",
+                "var_B": "Vitamin C causes the indophenol indicator to change color",
+                "var_C": "Indophenol does not change color with Fruitsnap"
+            },
+            "raw_edges_by_id": [
+                {
+                    "source": "var_A",
+                    "target": "var_C"
+                },
+                {
+                    "source": "var_B",
+                    "target": "var_C"
+                }
+            ]
+        }
+    },
+    {
+        "question_id": "II.13a.303.1",
+        "graph": {
+            "nodes": [
+                "Question asks what is the same about the finger patterns",
+                "Both finger patterns have a loop ridge pattern",
+                "Common classification of both patterns as loops",
+                "Shared fingerprint pattern is the loop type",
+                "Identification of the same pattern type in both samples"
+            ],
+            "edges": [
+                [
+                    "Question asks what is the same about the finger patterns",
+                    "Both finger patterns have a loop ridge pattern"
+                ],
+                [
+                    "Both finger patterns have a loop ridge pattern",
+                    "Common classification of both patterns as loops"
+                ],
+                [
+                    "Common classification of both patterns as loops",
+                    "Shared fingerprint pattern is the loop type"
+                ],
+                [
+                    "Shared fingerprint pattern is the loop type",
+                    "Identification of the same pattern type in both samples"
+                ]
+            ],
+            "adjacency_list": {
+                "Question asks what is the same about the finger patterns": [
+                    "Both finger patterns have a loop ridge pattern"
+                ],
+                "Both finger patterns have a loop ridge pattern": [
+                    "Common classification of both patterns as loops"
+                ],
+                "Common classification of both patterns as loops": [
+                    "Shared fingerprint pattern is the loop type"
+                ],
+                "Shared fingerprint pattern is the loop type": [
+                    "Identification of the same pattern type in both samples"
+                ],
+                "Identification of the same pattern type in both samples": []
+            },
+            "node_categories": {
+                "Question asks what is the same about the finger patterns": "Question Context or Given Information",
+                "Both finger patterns have a loop ridge pattern": "Student's Explanation or Mechanism",
+                "Common classification of both patterns as loops": "Student's Explanation or Mechanism",
+                "Shared fingerprint pattern is the loop type": "Student's Explanation or Mechanism",
+                "Identification of the same pattern type in both samples": "Student's Explanation or Mechanism"
+            },
+            "category_to_nodes": {
+                "Question Context or Given Information": [
+                    "Question asks what is the same about the finger patterns"
+                ],
+                "Student's Explanation or Mechanism": [
+                    "Both finger patterns have a loop ridge pattern",
+                    "Common classification of both patterns as loops",
+                    "Shared fingerprint pattern is the loop type",
+                    "Identification of the same pattern type in both samples"
+                ]
+            },
+            "node_id_to_label": {
+                "var_A": "Question asks what is the same about the finger patterns",
+                "var_B": "Both finger patterns have a loop ridge pattern",
+                "var_C": "Common classification of both patterns as loops",
+                "var_D": "Shared fingerprint pattern is the loop type",
+                "var_E": "Identification of the same pattern type in both samples"
+            },
+            "raw_edges_by_id": [
+                {
+                    "source": "var_A",
+                    "target": "var_B"
+                },
+                {
+                    "source": "var_B",
+                    "target": "var_C"
+                },
+                {
+                    "source": "var_C",
+                    "target": "var_D"
+                },
+                {
+                    "source": "var_D",
+                    "target": "var_E"
+                }
+            ]
+        }
+    },
+    {
+        "question_id": "II.13b.460.1",
+        "graph": {
+            "nodes": [
+                "Question Condition: Two finger patterns are presented for comparison.",
+                "Scientific Explanation: The loops in each finger pattern begin on opposite sides of the print.",
+                "Expected Conclusion: The difference observed is the starting position of the loops at opposite sides."
+            ],
+            "edges": [
+                [
+                    "Question Condition: Two finger patterns are presented for comparison.",
+                    "Scientific Explanation: The loops in each finger pattern begin on opposite sides of the print."
+                ],
+                [
+                    "Scientific Explanation: The loops in each finger pattern begin on opposite sides of the print.",
+                    "Expected Conclusion: The difference observed is the starting position of the loops at opposite sides."
+                ]
+            ],
+            "adjacency_list": {
+                "Question Condition: Two finger patterns are presented for comparison.": [
+                    "Scientific Explanation: The loops in each finger pattern begin on opposite sides of the print."
+                ],
+                "Scientific Explanation: The loops in each finger pattern begin on opposite sides of the print.": [
+                    "Expected Conclusion: The difference observed is the starting position of the loops at opposite sides."
+                ],
+                "Expected Conclusion: The difference observed is the starting position of the loops at opposite sides.": []
+            },
+            "node_categories": {
+                "Question Condition: Two finger patterns are presented for comparison.": "Question Context or Given Information",
+                "Scientific Explanation: The loops in each finger pattern begin on opposite sides of the print.": "Student's Explanation or Mechanism",
+                "Expected Conclusion: The difference observed is the starting position of the loops at opposite sides.": "Student's Conclusion"
+            },
+            "category_to_nodes": {
+                "Question Context or Given Information": [
+                    "Question Condition: Two finger patterns are presented for comparison."
+                ],
+                "Student's Explanation or Mechanism": [
+                    "Scientific Explanation: The loops in each finger pattern begin on opposite sides of the print."
+                ],
+                "Student's Conclusion": [
+                    "Expected Conclusion: The difference observed is the starting position of the loops at opposite sides."
+                ]
+            },
+            "node_id_to_label": {
+                "var_A": "Question Condition: Two finger patterns are presented for comparison.",
+                "var_B": "Scientific Explanation: The loops in each finger pattern begin on opposite sides of the print.",
+                "var_C": "Expected Conclusion: The difference observed is the starting position of the loops at opposite sides."
+            },
+            "raw_edges_by_id": [
+                {
+                    "source": "var_A",
+                    "target": "var_B"
+                },
+                {
+                    "source": "var_B",
+                    "target": "var_C"
+                }
+            ]
+        }
+    },
+    {
+        "question_id": "II.20b.391.1",
+        "graph": {
+            "nodes": [
+                "Ink remains black and does not separate in water",
+                "Use of vinegar as eluent instead of water",
+                "Pigments in permanent ink separate during chromatography",
+                "Observation of multiple distinct color bands",
+                "Chromatography process separates substances based on polarity differences",
+                "Acetic acid in vinegar interacts with ink components",
+                "Visible color separation is evidence of chemical separation",
+                "Single black band indicates no separation occurred",
+                "Multiple color bands indicate separation success"
+            ],
+            "edges": [
+                [
+                    "Use of vinegar as eluent instead of water",
+                    "Pigments in permanent ink separate during chromatography"
+                ],
+                [
+                    "Pigments in permanent ink separate during chromatography",
+                    "Observation of multiple distinct color bands"
+                ],
+                [
+                    "Observation of multiple distinct color bands",
+                    "Multiple color bands indicate separation success"
+                ],
+                [
+                    "Single black band indicates no separation occurred",
+                    "Ink remains black and does not separate in water"
+                ]
+            ],
+            "adjacency_list": {
+                "Ink remains black and does not separate in water": [],
+                "Use of vinegar as eluent instead of water": [
+                    "Pigments in permanent ink separate during chromatography"
+                ],
+                "Pigments in permanent ink separate during chromatography": [
+                    "Observation of multiple distinct color bands"
+                ],
+                "Observation of multiple distinct color bands": [
+                    "Multiple color bands indicate separation success"
+                ],
+                "Chromatography process separates substances based on polarity differences": [],
+                "Acetic acid in vinegar interacts with ink components": [],
+                "Visible color separation is evidence of chemical separation": [],
+                "Single black band indicates no separation occurred": [
+                    "Ink remains black and does not separate in water"
+                ],
+                "Multiple color bands indicate separation success": []
+            },
+            "node_categories": {
+                "Ink remains black and does not separate in water": "Question Context or Given Information",
+                "Use of vinegar as eluent instead of water": "Question Context or Given Information",
+                "Pigments in permanent ink separate during chromatography": "Question Context or Given Information",
+                "Observation of multiple distinct color bands": "Question Context or Given Information",
+                "Chromatography process separates substances based on polarity differences": "Not relevant",
+                "Acetic acid in vinegar interacts with ink components": "Not relevant",
+                "Visible color separation is evidence of chemical separation": "Not relevant",
+                "Single black band indicates no separation occurred": "Question Context or Given Information",
+                "Multiple color bands indicate separation success": "Not relevant"
+            },
+            "category_to_nodes": {
+                "Question Context or Given Information": [
+                    "Ink remains black and does not separate in water",
+                    "Use of vinegar as eluent instead of water",
+                    "Pigments in permanent ink separate during chromatography",
+                    "Observation of multiple distinct color bands",
+                    "Single black band indicates no separation occurred"
+                ],
+                "Not relevant": [
+                    "Chromatography process separates substances based on polarity differences",
+                    "Acetic acid in vinegar interacts with ink components",
+                    "Visible color separation is evidence of chemical separation",
+                    "Multiple color bands indicate separation success"
+                ]
+            },
+            "node_id_to_label": {
+                "var_A": "Ink remains black and does not separate in water",
+                "var_B": "Use of vinegar as eluent instead of water",
+                "var_C": "Pigments in permanent ink separate during chromatography",
+                "var_D": "Observation of multiple distinct color bands",
+                "var_E": "Chromatography process separates substances based on polarity differences",
+                "var_F": "Acetic acid in vinegar interacts with ink components",
+                "var_G": "Visible color separation is evidence of chemical separation",
+                "var_H": "Single black band indicates no separation occurred",
+                "var_I": "Multiple color bands indicate separation success"
+            },
+            "raw_edges_by_id": [
+                {
+                    "source": "var_B",
+                    "target": "var_C"
+                },
+                {
+                    "source": "var_C",
+                    "target": "var_D"
+                },
+                {
+                    "source": "var_D",
+                    "target": "var_I"
+                },
+                {
+                    "source": "var_H",
+                    "target": "var_A"
+                }
+            ]
+        }
+    },
+    {
+        "question_id": "II.24b.395.1",
+        "graph": {
+            "nodes": [
+                "Carbon printing method is used to obtain paw prints",
+                "Paw prints are collected from two dogs",
+                "Comparing patterns in the paw prints",
+                "Pattern features match (same size and arrangement)",
+                "Paw patterns are identified as identical",
+                "Conclusion: Dogs have same paw patterns"
+            ],
+            "edges": [
+                [
+                    "Carbon printing method is used to obtain paw prints",
+                    "Paw prints are collected from two dogs"
+                ],
+                [
+                    "Paw prints are collected from two dogs",
+                    "Comparing patterns in the paw prints"
+                ],
+                [
+                    "Comparing patterns in the paw prints",
+                    "Pattern features match (same size and arrangement)"
+                ],
+                [
+                    "Pattern features match (same size and arrangement)",
+                    "Conclusion: Dogs have same paw patterns"
+                ]
+            ],
+            "adjacency_list": {
+                "Carbon printing method is used to obtain paw prints": [
+                    "Paw prints are collected from two dogs"
+                ],
+                "Paw prints are collected from two dogs": [
+                    "Comparing patterns in the paw prints"
+                ],
+                "Comparing patterns in the paw prints": [
+                    "Pattern features match (same size and arrangement)"
+                ],
+                "Pattern features match (same size and arrangement)": [
+                    "Conclusion: Dogs have same paw patterns"
+                ],
+                "Paw patterns are identified as identical": [],
+                "Conclusion: Dogs have same paw patterns": []
+            },
+            "node_categories": {
+                "Carbon printing method is used to obtain paw prints": "Question Context or Given Information",
+                "Paw prints are collected from two dogs": "Question Context or Given Information",
+                "Comparing patterns in the paw prints": "Student's Explanation or Mechanism",
+                "Pattern features match (same size and arrangement)": "Student's Explanation or Mechanism",
+                "Paw patterns are identified as identical": "Student's Explanation or Mechanism",
+                "Conclusion: Dogs have same paw patterns": "Student's Conclusion"
+            },
+            "category_to_nodes": {
+                "Question Context or Given Information": [
+                    "Carbon printing method is used to obtain paw prints",
+                    "Paw prints are collected from two dogs"
+                ],
+                "Student's Explanation or Mechanism": [
+                    "Comparing patterns in the paw prints",
+                    "Pattern features match (same size and arrangement)",
+                    "Paw patterns are identified as identical"
+                ],
+                "Student's Conclusion": [
+                    "Conclusion: Dogs have same paw patterns"
+                ]
+            },
+            "node_id_to_label": {
+                "var_A": "Carbon printing method is used to obtain paw prints",
+                "var_B": "Paw prints are collected from two dogs",
+                "var_C": "Comparing patterns in the paw prints",
+                "var_D": "Pattern features match (same size and arrangement)",
+                "var_E": "Paw patterns are identified as identical",
+                "var_F": "Conclusion: Dogs have same paw patterns"
+            },
+            "raw_edges_by_id": [
+                {
+                    "source": "var_A",
+                    "target": "var_B"
+                },
+                {
+                    "source": "var_B",
+                    "target": "var_C"
+                },
+                {
+                    "source": "var_C",
+                    "target": "var_D"
+                },
+                {
+                    "source": "var_D",
+                    "target": "var_F"
+                }
+            ]
+        }
+    },
+    {
+        "question_id": "II.26.403.1",
+        "graph": {
+            "nodes": [
+                "Observation of rubbings of two different fabrics",
+                "Fabric A has a smooth, fine texture",
+                "Fabric B has a rough, coarse texture",
+                "Differences in surface structure affect the appearance in rubbings",
+                "Conclusion about fabric A being smoother based on rubbings",
+                "Conclusion about fabric B being rougher based on rubbings",
+                "Conclusion that rubbings reveal textural differences"
+            ],
+            "edges": [
+                [
+                    "Observation of rubbings of two different fabrics",
+                    "Fabric A has a smooth, fine texture"
+                ],
+                [
+                    "Observation of rubbings of two different fabrics",
+                    "Fabric B has a rough, coarse texture"
+                ],
+                [
+                    "Observation of rubbings of two different fabrics",
+                    "Differences in surface structure affect the appearance in rubbings"
+                ],
+                [
+                    "Fabric A has a smooth, fine texture",
+                    "Conclusion about fabric A being smoother based on rubbings"
+                ],
+                [
+                    "Fabric B has a rough, coarse texture",
+                    "Conclusion about fabric B being rougher based on rubbings"
+                ],
+                [
+                    "Differences in surface structure affect the appearance in rubbings",
+                    "Conclusion that rubbings reveal textural differences"
+                ]
+            ],
+            "adjacency_list": {
+                "Observation of rubbings of two different fabrics": [
+                    "Fabric A has a smooth, fine texture",
+                    "Fabric B has a rough, coarse texture",
+                    "Differences in surface structure affect the appearance in rubbings"
+                ],
+                "Fabric A has a smooth, fine texture": [
+                    "Conclusion about fabric A being smoother based on rubbings"
+                ],
+                "Fabric B has a rough, coarse texture": [
+                    "Conclusion about fabric B being rougher based on rubbings"
+                ],
+                "Differences in surface structure affect the appearance in rubbings": [
+                    "Conclusion that rubbings reveal textural differences"
+                ],
+                "Conclusion about fabric A being smoother based on rubbings": [],
+                "Conclusion about fabric B being rougher based on rubbings": [],
+                "Conclusion that rubbings reveal textural differences": []
+            },
+            "node_categories": {
+                "Observation of rubbings of two different fabrics": "Question Context or Given Information",
+                "Fabric A has a smooth, fine texture": "Student's Explanation or Mechanism",
+                "Fabric B has a rough, coarse texture": "Student's Explanation or Mechanism",
+                "Differences in surface structure affect the appearance in rubbings": "Student's Explanation or Mechanism",
+                "Conclusion about fabric A being smoother based on rubbings": "Student's Conclusion",
+                "Conclusion about fabric B being rougher based on rubbings": "Student's Conclusion",
+                "Conclusion that rubbings reveal textural differences": "Student's Conclusion"
+            },
+            "category_to_nodes": {
+                "Question Context or Given Information": [
+                    "Observation of rubbings of two different fabrics"
+                ],
+                "Student's Explanation or Mechanism": [
+                    "Fabric A has a smooth, fine texture",
+                    "Fabric B has a rough, coarse texture",
+                    "Differences in surface structure affect the appearance in rubbings"
+                ],
+                "Student's Conclusion": [
+                    "Conclusion about fabric A being smoother based on rubbings",
+                    "Conclusion about fabric B being rougher based on rubbings",
+                    "Conclusion that rubbings reveal textural differences"
+                ]
+            },
+            "node_id_to_label": {
+                "var_A": "Observation of rubbings of two different fabrics",
+                "var_B": "Fabric A has a smooth, fine texture",
+                "var_C": "Fabric B has a rough, coarse texture",
+                "var_D": "Differences in surface structure affect the appearance in rubbings",
+                "var_E": "Conclusion about fabric A being smoother based on rubbings",
+                "var_F": "Conclusion about fabric B being rougher based on rubbings",
+                "var_G": "Conclusion that rubbings reveal textural differences"
+            },
+            "raw_edges_by_id": [
+                {
+                    "source": "var_A",
+                    "target": "var_B"
+                },
+                {
+                    "source": "var_A",
+                    "target": "var_C"
+                },
+                {
+                    "source": "var_A",
+                    "target": "var_D"
+                },
+                {
+                    "source": "var_B",
+                    "target": "var_E"
+                },
+                {
+                    "source": "var_C",
+                    "target": "var_F"
+                },
+                {
+                    "source": "var_D",
+                    "target": "var_G"
+                }
+            ]
+        }
+    },
+    {
+        "question_id": "II.38.206.1",
+        "graph": {
+            "nodes": [
+                "Mirror placed along line of symmetry on flat object",
+                "Mirror reflection creates symmetrical counterpart",
+                "Object appears whole and complete in view"
+            ],
+            "edges": [
+                [
+                    "Mirror placed along line of symmetry on flat object",
+                    "Mirror reflection creates symmetrical counterpart"
+                ],
+                [
+                    "Mirror reflection creates symmetrical counterpart",
+                    "Object appears whole and complete in view"
+                ]
+            ],
+            "adjacency_list": {
+                "Mirror placed along line of symmetry on flat object": [
+                    "Mirror reflection creates symmetrical counterpart"
+                ],
+                "Mirror reflection creates symmetrical counterpart": [
+                    "Object appears whole and complete in view"
+                ],
+                "Object appears whole and complete in view": []
+            },
+            "node_categories": {
+                "Mirror placed along line of symmetry on flat object": "Question Context or Given Information",
+                "Mirror reflection creates symmetrical counterpart": "Student's Explanation or Mechanism",
+                "Object appears whole and complete in view": "Student's Explanation or Mechanism"
+            },
+            "category_to_nodes": {
+                "Question Context or Given Information": [
+                    "Mirror placed along line of symmetry on flat object"
+                ],
+                "Student's Explanation or Mechanism": [
+                    "Mirror reflection creates symmetrical counterpart",
+                    "Object appears whole and complete in view"
+                ]
+            },
+            "node_id_to_label": {
+                "var_A": "Mirror placed along line of symmetry on flat object",
+                "var_B": "Mirror reflection creates symmetrical counterpart",
+                "var_C": "Object appears whole and complete in view"
+            },
+            "raw_edges_by_id": [
+                {
+                    "source": "var_A",
+                    "target": "var_B"
+                },
+                {
+                    "source": "var_B",
+                    "target": "var_C"
+                }
+            ]
+        }
+    },
+    {
+        "question_id": "LF.13a.384.1",
+        "graph": {
+            "nodes": [
+                "Deposition process",
+                "Earth materials are transported",
+                "Transporting force (like water/air) loses energy",
+                "Earth materials settle out of transporting medium",
+                "Sediment accumulates in layers"
+            ],
+            "edges": [
+                [
+                    "Earth materials are transported",
+                    "Transporting force (like water/air) loses energy"
+                ],
+                [
+                    "Transporting force (like water/air) loses energy",
+                    "Earth materials settle out of transporting medium"
+                ],
+                [
+                    "Earth materials settle out of transporting medium",
+                    "Sediment accumulates in layers"
+                ]
+            ],
+            "adjacency_list": {
+                "Deposition process": [],
+                "Earth materials are transported": [
+                    "Transporting force (like water/air) loses energy"
+                ],
+                "Transporting force (like water/air) loses energy": [
+                    "Earth materials settle out of transporting medium"
+                ],
+                "Earth materials settle out of transporting medium": [
+                    "Sediment accumulates in layers"
+                ],
+                "Sediment accumulates in layers": []
+            },
+            "node_categories": {
+                "Deposition process": "Question Context or Given Information",
+                "Earth materials are transported": "Question Context or Given Information",
+                "Transporting force (like water/air) loses energy": "Question Context or Given Information",
+                "Earth materials settle out of transporting medium": "Question Context or Given Information",
+                "Sediment accumulates in layers": "Question Context or Given Information"
+            },
+            "category_to_nodes": {
+                "Question Context or Given Information": [
+                    "Deposition process",
+                    "Earth materials are transported",
+                    "Transporting force (like water/air) loses energy",
+                    "Earth materials settle out of transporting medium",
+                    "Sediment accumulates in layers"
+                ]
+            },
+            "node_id_to_label": {
+                "var_A": "Deposition process",
+                "var_B": "Earth materials are transported",
+                "var_C": "Transporting force (like water/air) loses energy",
+                "var_D": "Earth materials settle out of transporting medium",
+                "var_E": "Sediment accumulates in layers"
+            },
+            "raw_edges_by_id": [
+                {
+                    "source": "var_B",
+                    "target": "var_C"
+                },
+                {
+                    "source": "var_C",
+                    "target": "var_D"
+                },
+                {
+                    "source": "var_D",
+                    "target": "var_E"
+                }
+            ]
+        }
+    }
+]

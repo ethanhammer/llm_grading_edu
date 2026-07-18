@@ -4,25 +4,24 @@ import pandas as pd
 from sklearn.metrics import accuracy_score, precision_recall_fscore_support, roc_auc_score, confusion_matrix, classification_report
 from sklearn.utils.class_weight import compute_class_weight
 import os
-from PIL import Image
 import pickle
 from sklearn.decomposition import PCA
+from sentence_transformers import SentenceTransformer
 import networkx as nx
 from scipy.stats import entropy
 
-class StudentScoreCalculator:
-    def __init__(self, category_weights, embedding_dim=50, pca_model_path="pca_model.pkl", ablation_mode="None", drawing_pca_dim=32, drawing_pca_path="drawing_pca.pkl"):
+class StudentScoreCalculator:    
+    def __init__(self, category_weights, embedding_dim=50, pca_model_path="pca_model.pkl", ablation_mode="None", print_graphs=False):
         self.category_weights = category_weights
         self.ablation_mode = ablation_mode
         self.embedding_dim = embedding_dim
-        self.drawing_pca_dim = drawing_pca_dim
+        self.print_graphs = print_graphs
 
-        from sentence_transformers import SentenceTransformer
+
         print("[INFO] Initializing Sentence Transformer model...")
         self.embedding_model = SentenceTransformer('all-mpnet-base-v2')
 
         self.pca_model_path = pca_model_path
-        self.drawing_pca_path = drawing_pca_path
 
         if os.path.exists(self.pca_model_path):
             with open(self.pca_model_path, "rb") as f:
@@ -30,13 +29,94 @@ class StudentScoreCalculator:
         else:
             self.pca = None
 
-        if os.path.exists(self.drawing_pca_path):
-            with open(self.drawing_pca_path, "rb") as f:
-                self.drawing_pca = pickle.load(f)
+    def _normalize_label(self, label, node_categories=None):
+        if label is None:
+            return ""
+        if isinstance(label, str):
+            text = label.strip()
         else:
-            self.drawing_pca = None
-            
-        print("[INFO] Using simplified image features instead of ResNet18")
+            text = str(label).strip()
+        if node_categories:
+            mapped = node_categories.get(text)
+            if mapped is not None:
+                text = str(mapped)
+        return " ".join(text.lower().split())
+
+    def _collect_graph_tokens(self, graph):
+        if not graph or not isinstance(graph, dict):
+            return set(), set(), set()
+
+        node_categories = graph.get('node_categories', {}) or {}
+        nodes = set()
+        directed_edges = set()
+        undirected_edges = set()
+
+        def add_edge(src, tgt):
+            src_label = self._normalize_label(src, node_categories)
+            tgt_label = self._normalize_label(tgt, node_categories)
+            if not src_label and not tgt_label:
+                return
+            if src_label:
+                nodes.add(src_label)
+            if tgt_label:
+                nodes.add(tgt_label)
+            if src_label and tgt_label:
+                directed_edges.add((src_label, tgt_label))
+                if src_label != tgt_label:
+                    undirected_edges.add(tuple(sorted((src_label, tgt_label))))
+                else:
+                    undirected_edges.add((src_label, src_label))
+
+        for edge in graph.get('edges', []) or []:
+            if isinstance(edge, (list, tuple)) and len(edge) >= 2:
+                add_edge(edge[0], edge[1])
+
+        adjacency = graph.get('adjacency_list', {}) or {}
+        for src, targets in adjacency.items():
+            for tgt in targets or []:
+                add_edge(src, tgt)
+
+        return nodes, directed_edges, undirected_edges
+
+    def calculate_graph_similarity(self, item):
+        """Compute a soft graph similarity between the student's graph and the reference GT graph.
+        The score combines node overlap with directed and undirected edge overlap so that
+        semantically related graphs receive non-zero similarity even when the exact edge labels
+        differ slightly.
+        Returns a float in [0, 1].
+        """
+        if "no_graph" in self.ablation_mode or "no_graph_similarity" in self.ablation_mode:
+            return 0.0
+
+        student_graph = item.get('graph', {}) or {}
+        ref_graph = item.get('reference_graph', {}) or {}
+
+        student_nodes, student_edges, student_undirected_edges = self._collect_graph_tokens(student_graph)
+        ref_nodes, ref_edges, ref_undirected_edges = self._collect_graph_tokens(ref_graph)
+
+        # if self.print_graphs:
+        #     qid = item.get('question_id', '<no-id>')
+        #     print(f"[GRAPH-COMPARE] question_id={qid}")
+        #     print("  student edges:", sorted(list(student_edges)))
+        #     print("  reference edges:", sorted(list(ref_edges)))
+
+        if not student_nodes and not ref_nodes and not student_edges and not ref_edges:
+            return 1.0
+
+        node_union = student_nodes | ref_nodes
+        node_similarity = 0.0 if not node_union else len(student_nodes & ref_nodes) / len(node_union)
+
+        edge_union = student_edges | ref_edges
+        edge_similarity = 0.0 if not edge_union else len(student_edges & ref_edges) / len(edge_union)
+
+        undirected_union = student_undirected_edges | ref_undirected_edges
+        undirected_similarity = 0.0 if not undirected_union else len(student_undirected_edges & ref_undirected_edges) / len(undirected_union)
+
+        edge_similarity = max(edge_similarity, undirected_similarity)
+        similarity = 0.5 * node_similarity + 0.5 * edge_similarity
+
+        # print(f"[DEBUG] Graph similarity: node={node_similarity:.3f}, edge={edge_similarity:.3f}, combined={similarity:.3f}")
+        return round(float(similarity), 6)
 
     def train_pca(self, text_samples):
         embeddings = self.embedding_model.encode(text_samples)
@@ -44,18 +124,6 @@ class StudentScoreCalculator:
         self.pca.fit(embeddings)
         with open(self.pca_model_path, "wb") as f:
             pickle.dump(self.pca, f)
-
-    def train_drawing_pca(self, image_paths):
-        print("[INFO] Training PCA for drawing features...")
-        features = []
-        for path in image_paths:
-            feat = self.extract_drawing_feature_raw(path)
-            features.append(feat)
-        features = np.array(features)
-        self.drawing_pca = PCA(n_components=self.drawing_pca_dim)
-        self.drawing_pca.fit(features)
-        with open(self.drawing_pca_path, "wb") as f:
-            pickle.dump(self.drawing_pca, f)
 
     def reduce_text_embedding(self, text):
         if "no_text_embedding" in self.ablation_mode:
@@ -65,58 +133,6 @@ class StudentScoreCalculator:
             return embedding[0][:self.embedding_dim]
         return self.pca.transform(embedding)[0]
 
-    def extract_drawing_feature_raw(self, image_path):
-        try:
-            # Check if the image path exists
-            if not os.path.exists(image_path):
-                # Try to find the file just by the basename
-                basename = os.path.basename(image_path)
-                possible_paths = [
-                    f"./Data_Sample/img/{basename}",
-                    f"./img/{basename}",
-                    f"./data/img/{basename}"
-                ]
-                
-                for path in possible_paths:
-                    if os.path.exists(path):
-                        image_path = path
-                        break
-                else:
-                    print(f"[WARNING] Could not find image {image_path}")
-                    return np.zeros(512)
-            
-            # Use simple image features instead of ResNet
-            try:
-                image = Image.open(image_path).convert("RGB")
-                # Resize to a standard size
-                image = image.resize((224, 224))
-                # Convert to numpy array and normalize
-                img_array = np.array(image) / 255.0
-                # Extract simple features: average color channels and some statistics
-                features = []
-                # Average RGB values
-                features.extend(np.mean(img_array, axis=(0,1)))
-                # Standard deviation of RGB values
-                features.extend(np.std(img_array, axis=(0,1)))
-                # Flatten and take some pixel samples
-                flat_img = img_array.flatten()
-                sample_indices = np.linspace(0, len(flat_img)-1, 506).astype(int)
-                features.extend(flat_img[sample_indices])
-                
-                return np.array(features)
-            except Exception as e:
-                print(f"[WARNING] Error processing image: {e}")
-                return np.zeros(512)
-        except Exception as e:
-            print(f"[WARNING] Could not load image {image_path}: {e}")
-            return np.zeros(512)
-
-    def extract_drawing_feature(self, image_path):
-        raw_feature = self.extract_drawing_feature_raw(image_path)
-        if self.drawing_pca is not None:
-            return self.drawing_pca.transform([raw_feature])[0]
-        else:
-            return raw_feature[:self.drawing_pca_dim]
 
     def calculate_graph_features(self, item):
         edges = item['graph']['edges']
@@ -163,11 +179,8 @@ class StudentScoreCalculator:
 
         if "no_graph" not in self.ablation_mode:
             features.extend(self.calculate_graph_features(item))
-
-        if "drawing_cnn_only" in self.ablation_mode:
-            features.extend(self.extract_drawing_feature(item['path']))
-        elif "no_drawing" not in self.ablation_mode:
-            features.append(item.get("Drawing Elements counts", 0))
+            # add explicit graph similarity against reference GT (if available)
+            features.append(self.calculate_graph_similarity(item))
 
         if "no_textual" not in self.ablation_mode:
             features.append(item.get("Written Text length", 0))
@@ -176,5 +189,5 @@ class StudentScoreCalculator:
         written_text = item.get("Written Text", "")
         features.extend(self.reduce_text_embedding(written_text))
 
-        print(f"[INFO] Feature vector length: {len(features)} (Ablation mode: {self.ablation_mode})")
+        # print(f"[INFO] Feature vector length: {len(features)} (Ablation mode: {self.ablation_mode})")
         return features
